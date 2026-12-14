@@ -337,7 +337,7 @@ const SCHEDULE = {
     {
       names: ["Millers · bakery"],
       who: "Millers Bespoke Bakery Ltd",
-      phones: [{ text: "Sophie Jallow, 020 7720 1234", tel: "+442077201234" }],
+      phones: [{ text: "Paul Bitmead, 020 7720 1234", tel: "+442077201234" }],
       emails: [],
       notes: [
         "Standing orders: contact Millers to amend.",

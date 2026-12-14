@@ -329,7 +329,7 @@ const SCHEDULE = {
         { text: "01869 246 164", tel: "+441869246164" },
         { text: "07768 584466", tel: "+447768584466" },
       ],
-      emails: ["jack.keating@the-menu.com"],
+      emails: ["jack.keating@the-menu.com", "bicesterteam@the-menu.com"],
       notes: [
         "Order cut-offs: Mon 21 Dec by 4pm (for Thu 24 Dec); Wed 23 Dec by 4pm (for Mon 28 & Tue 29 Dec); Wed 30 Dec by 4pm (for Sat 2 Jan). Other days normal.",
       ],
@@ -338,7 +338,7 @@ const SCHEDULE = {
       names: ["Millers · bakery"],
       who: "Millers Bespoke Bakery Ltd",
       phones: [{ text: "Paul Bitmead, 020 7720 1234", tel: "+442077201234" }],
-      emails: [],
+      emails: ["info@millersbakery.co.uk"],
       notes: [
         "Standing orders: contact Millers to amend.",
         "Office closed bank holidays and weekends; deliveries still run Mon 28 Dec and Sat 2 Jan.",
@@ -359,7 +359,7 @@ const SCHEDULE = {
       names: ["Wright Brothers · fish"],
       who: "",
       phones: [{ text: "0207 403 9559", tel: "+442074039559" }],
-      emails: ["wholesale@thewrightbrothers.co.uk"],
+      emails: ["wholesale@thewrightbrothers.co.uk", "creditcontroller@thewrightbrothers.co.uk"],
       notes: [
         "Fish limited over festive period – discuss Christmas requirements with your Account Manager ASAP",
         "Oyster orders (Christmas & New Year oyster orders notice): pre-order only for week commencing 21st Dec through to and including week commencing 4th Jan. Order deadline by close of business: French oysters Mon 14 Dec 2026; UK & Irish oysters Tue 15 Dec 2026.",

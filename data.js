@@ -376,5 +376,19 @@ const SCHEDULE = {
         href: "https://us.list-manage.com/pi2OPXqOsTm?e=111d92d36a&c2id=1a965cdcb70a0d799b6c061c153d5e44",
       },
     },
+    {
+      names: ["Woods Foodservice"],
+      who: "",
+      phones: [],
+      emails: ["customerservice@woodsfoodservice.co.uk", "stefano@woodsfoodservice.co.uk"],
+      notes: ["Discrepancies and credits go to customer service; Stefano is the account rep.", "Christmas schedule not yet received."],
+    },
+    {
+      names: ["Select Meat"],
+      who: "",
+      phones: [{ text: "Office 020 7538 1288", tel: "+442075381288" }],
+      emails: ["orders@selectmeat.co.uk", "jack@selectmeat.co.uk", "info@selectmeat.co.uk"],
+      notes: ["Orders to orders@; Jack is the main contact; info@ for general enquiries.", "Christmas schedule not yet received."],
+    },
   ],
 };

@@ -15,7 +15,7 @@ const SCHEDULE = {
       iso: "2026-12-21",
       tag: "",
       kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }],
+      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }],
       extra: [],
       orders: [
         { supplier: "TMP", time: "4pm", early: true, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
@@ -31,7 +31,7 @@ const SCHEDULE = {
       iso: "2026-12-22",
       tag: "",
       kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }],
+      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }],
       extra: ["Cobble Lane – last despatch before Christmas (arrives next day) – TBC"],
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
@@ -56,7 +56,7 @@ const SCHEDULE = {
       iso: "2026-12-23",
       tag: "",
       kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }],
+      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }],
       extra: [],
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "mon-28-dec", label: "Mon 28 Dec" }] },
@@ -87,6 +87,7 @@ const SCHEDULE = {
         { name: "Oliverrilli", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Oliverrilli fresh pasta", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "12pm", early: true } },
         { name: "Wright Brothers" },
+        { name: "Harvey & Brockless" },
       ],
       extra: [],
       orders: [
@@ -113,6 +114,7 @@ const SCHEDULE = {
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
       ],
     },
     {
@@ -133,6 +135,7 @@ const SCHEDULE = {
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
       ],
     },
     {
@@ -153,6 +156,7 @@ const SCHEDULE = {
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
       ],
     },
     {
@@ -174,6 +178,7 @@ const SCHEDULE = {
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
       ],
     },
     {
@@ -190,6 +195,7 @@ const SCHEDULE = {
         { name: "Millers", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12:00", early: true } },
         { name: "Oliverrilli", order: { slug: "tue-29-dec", label: "Tue 29 Dec", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
+        { name: "Harvey & Brockless" },
       ],
       extra: ["Cobble Lane – despatch (arrives next day) – TBC"],
       orders: [
@@ -212,6 +218,7 @@ const SCHEDULE = {
         { name: "Oliverrilli", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Oliverrilli fresh pasta", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "12pm", early: true } },
         { name: "Wright Brothers" },
+        { name: "Harvey & Brockless" },
       ],
       extra: ["Cobble Lane – emergencies only despatch (arrives next day) – TBC"],
       orders: [
@@ -235,6 +242,7 @@ const SCHEDULE = {
         { name: "Millers" },
         { name: "Oliverrilli", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
+        { name: "Harvey & Brockless" },
       ],
       extra: [],
       orders: [
@@ -261,6 +269,7 @@ const SCHEDULE = {
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
       ],
     },
     {
@@ -277,6 +286,7 @@ const SCHEDULE = {
         { name: "Millers", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "", early: true } },
         { name: "Oliverrilli", order: { slug: "sat-2-jan", label: "Sat 2 Jan", time: "8am (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
+        { name: "Harvey & Brockless" },
       ],
       extra: [],
       orders: [
@@ -296,7 +306,7 @@ const SCHEDULE = {
       deliveries: [],
       extra: [],
       orders: [],
-      closed: ["TMP", "Millers", "Wright Brothers", "Cobble Lane (no despatch – TBC)"],
+      closed: ["TMP", "Millers", "Wright Brothers", "Cobble Lane (no despatch – TBC)", "Harvey & Brockless"],
     },
     {
       slug: "mon-4-jan",
@@ -312,6 +322,7 @@ const SCHEDULE = {
         { name: "Millers", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "", early: true } },
         { name: "Oliverrilli", order: { slug: "mon-4-jan", label: "Mon 4 Jan", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
+        { name: "Harvey & Brockless" },
       ],
       extra: ["Cobble Lane – normal despatch resumes (arrives next day) – TBC"],
       orders: [

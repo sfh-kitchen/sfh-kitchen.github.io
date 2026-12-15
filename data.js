@@ -84,14 +84,14 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP", order: { slug: "mon-21-dec", label: "Mon 21 Dec", time: "4pm", early: true } },
         { name: "Millers", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "", early: true } },
-        { name: "Oliverrilli", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12pm", early: false } },
+        { name: "Oliverrilli", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Oliverrilli fresh pasta", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "12pm", early: true } },
         { name: "Wright Brothers" },
       ],
       extra: [],
       orders: [
         { supplier: "Millers", time: "12:00", early: true, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
-        { supplier: "Oliverrilli", time: "12pm", early: false, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
+        { supplier: "Oliverrilli", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
       ],
       closed: ["Cobble Lane (no despatch)"],
     },
@@ -188,12 +188,12 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP", order: { slug: "wed-23-dec", label: "Wed 23 Dec", time: "4pm", early: true } },
         { name: "Millers", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12:00", early: true } },
-        { name: "Oliverrilli", order: { slug: "tue-29-dec", label: "Tue 29 Dec", time: "2pm", early: false } },
+        { name: "Oliverrilli", order: { slug: "tue-29-dec", label: "Tue 29 Dec", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
       ],
       extra: ["Cobble Lane – despatch (arrives next day)"],
       orders: [
-        { supplier: "Oliverrilli", time: "2pm", early: false, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
+        { supplier: "Oliverrilli", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
       ],
       closed: [],
     },
@@ -209,7 +209,7 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP" },
         { name: "Millers" },
-        { name: "Oliverrilli", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "2pm", early: false } },
+        { name: "Oliverrilli", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Oliverrilli fresh pasta", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "12pm", early: true } },
         { name: "Wright Brothers" },
       ],
@@ -217,7 +217,7 @@ const SCHEDULE = {
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
         { supplier: "TMP", time: "4pm", early: true, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
-        { supplier: "Oliverrilli", time: "2pm", early: false, covers: [{ slug: "wed-30-dec", label: "Wed 30 Dec" }] },
+        { supplier: "Oliverrilli", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "wed-30-dec", label: "Wed 30 Dec" }] },
       ],
       closed: [],
     },
@@ -233,13 +233,13 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP" },
         { name: "Millers" },
-        { name: "Oliverrilli", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "12pm", early: false } },
+        { name: "Oliverrilli", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
       ],
       extra: [],
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
-        { supplier: "Oliverrilli", time: "12pm", early: false, covers: [{ slug: "thu-31-dec", label: "Thu 31 Dec" }] },
+        { supplier: "Oliverrilli", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "thu-31-dec", label: "Thu 31 Dec" }] },
       ],
       closed: ["Cobble Lane (no despatch)"],
     },
@@ -275,12 +275,12 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "4pm", early: true } },
         { name: "Millers", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "", early: true } },
-        { name: "Oliverrilli", order: { slug: "sat-2-jan", label: "Sat 2 Jan", time: "8am", early: false } },
+        { name: "Oliverrilli", order: { slug: "sat-2-jan", label: "Sat 2 Jan", time: "8am (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
       ],
       extra: [],
       orders: [
-        { supplier: "Oliverrilli", time: "8am", early: false, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
+        { supplier: "Oliverrilli", time: "8am (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
       ],
       closed: ["Cobble Lane (no despatch)"],
     },
@@ -310,13 +310,13 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP" },
         { name: "Millers", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "", early: true } },
-        { name: "Oliverrilli", order: { slug: "mon-4-jan", label: "Mon 4 Jan", time: "2pm", early: false } },
+        { name: "Oliverrilli", order: { slug: "mon-4-jan", label: "Mon 4 Jan", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
       ],
       extra: ["Cobble Lane – normal despatch resumes (arrives next day)"],
       orders: [
         { supplier: "Oliverrilli fresh pasta", time: "12pm", early: true, covers: [{ label: "Wed 6 Jan" }] },
-        { supplier: "Oliverrilli", time: "2pm", early: false, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
+        { supplier: "Oliverrilli", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
       ],
       closed: [],
     },
@@ -355,24 +355,25 @@ const SCHEDULE = {
       emails: ["info@oliverrilli.com", "claudio@oliverrilli.com"],
       notes: [
         "Delivered via TMP – arrives on TMP's van; Oliverrilli cut-offs below are to make TMP's run.",
-        "General cut-off times: 24 Dec by 12pm; 29 & 30 Dec by 2pm; 31 Dec by 12pm; 2 Jan by 8am; 4 Jan by 2pm.",
+        "General cut-off times: 24 Dec by 12pm; 29 & 30 Dec by 2pm; 31 Dec by 12pm; 2 Jan by 8am; 4 Jan by 2pm. TBC – order days still being confirmed with Oliverrilli, so check before relying on these.",
         "Fresh pasta order cut-offs: Tue 22 Dec by 12pm (for 24 Dec & 30 Dec); Mon 4 Jan by 12pm (for 6 Jan).",
       ],
     },
     {
       names: ["Wright Brothers · fish"],
-      who: "Coryn Fahey (main account manager)",
+      who: "Alice Bulkeley (Senior Sales Account Manager) and Linda Vaca Gonzalez (Customer Service Executive), Park Royal",
       phones: [
         { text: "0207 403 9559", tel: "+442074039559" },
-        { text: "Coryn, 07775 315461", tel: "+447775315461" },
+        { text: "Linda, 07551 525010", tel: "+447551525010" },
       ],
       emails: [
         "wholesale@thewrightbrothers.co.uk",
         "creditcontroller@thewrightbrothers.co.uk",
-        "coryn.fahey@thewrightbrothers.co.uk",
+        "alice.bulkeley@thewrightbrothers.co.uk",
+        "linda.vacagonzalez@thewrightbrothers.co.uk",
       ],
       notes: [
-        "For credits, email Coryn.",
+        "For credits, email creditcontroller@thewrightbrothers.co.uk.",
         "Fish limited over festive period – discuss Christmas requirements with your Account Manager ASAP",
         "Oyster orders (Christmas & New Year oyster orders notice): pre-order only for week commencing 21st Dec through to and including week commencing 4th Jan. Order deadline by close of business: French oysters Mon 14 Dec 2026; UK & Irish oysters Tue 15 Dec 2026.",
       ],

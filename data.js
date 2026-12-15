@@ -562,7 +562,7 @@ const SCHEDULE = {
       notes: [
         "Discrepancies and credits go to customer service; Stefano is the account rep.",
         "Account rep on annual leave 16 Dec to 4 Jan: email customer service or Steve B and cc the rep. Call Steve B on 07741 900108.",
-        "Usually delivers Monday and Thursday. Christmas: no delivery Thu 24 Dec or Thu 31 Dec. Mon 28 Dec TBC – being checked with Kelmscott."
+        "Christmas schedule not yet received."
       ]
     },
     {
@@ -714,7 +714,7 @@ const SCHEDULE = {
         emails: []
       },
       notes: [
-        "Christmas schedule not yet received."
+        "Usually delivers Monday and Thursday. Christmas: no delivery Thu 24 Dec or Thu 31 Dec. Mon 28 Dec TBC – being checked with Kelmscott."
       ]
     }
   ],

@@ -714,7 +714,7 @@ const SCHEDULE = {
         emails: []
       },
       notes: [
-        "Usually delivers Monday and Thursday. Christmas: no delivery Thu 24 Dec or Thu 31 Dec. Mon 28 Dec TBC – being checked with Kelmscott."
+        "Usually delivers Monday and Thursday. Christmas: no delivery Thu 24 Dec."
       ]
     }
   ],

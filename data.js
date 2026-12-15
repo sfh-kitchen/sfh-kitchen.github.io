@@ -675,7 +675,6 @@ const SCHEDULE = {
         ]
       },
       notes: [
-        "Backup supplier for emergency orders.",
         "Christmas 2026 (own transport): deliveries as normal except no deliveries Sun 20 Dec, Fri 25 to Mon 28 Dec, Fri 1 Jan and Sun 3 Jan. Back as normal Sat 2 Jan and from Mon 4 Jan."
       ]
     },
@@ -702,7 +701,6 @@ const SCHEDULE = {
         emails: []
       },
       notes: [
-        "Backup supplier for emergency orders.",
         "Christmas schedule not yet received."
       ]
     }

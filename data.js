@@ -32,7 +32,7 @@ const SCHEDULE = {
       tag: "",
       kind: "normal",
       deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }],
-      extra: ["Cobble Lane – last despatch before Christmas (arrives next day)"],
+      extra: ["Cobble Lane – last despatch before Christmas (arrives next day) – TBC"],
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
         {
@@ -70,7 +70,7 @@ const SCHEDULE = {
           ],
         },
       ],
-      closed: ["Cobble Lane (no despatch)"],
+      closed: ["Cobble Lane (no despatch – TBC)"],
     },
     {
       slug: "thu-24-dec",
@@ -93,7 +93,7 @@ const SCHEDULE = {
         { supplier: "Millers", time: "12:00", early: true, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
         { supplier: "Oliverrilli", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
       ],
-      closed: ["Cobble Lane (no despatch)"],
+      closed: ["Cobble Lane (no despatch – TBC)"],
     },
     {
       slug: "fri-25-dec",
@@ -112,7 +112,7 @@ const SCHEDULE = {
         "Millers",
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
-        "Cobble Lane (no despatch)",
+        "Cobble Lane (no despatch – TBC)",
       ],
     },
     {
@@ -132,7 +132,7 @@ const SCHEDULE = {
         "Millers",
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
-        "Cobble Lane (no despatch)",
+        "Cobble Lane (no despatch – TBC)",
       ],
     },
     {
@@ -152,7 +152,7 @@ const SCHEDULE = {
         "Millers",
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
-        "Cobble Lane (no despatch)",
+        "Cobble Lane (no despatch – TBC)",
       ],
     },
     {
@@ -173,7 +173,7 @@ const SCHEDULE = {
       closed: [
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
-        "Cobble Lane (no despatch)",
+        "Cobble Lane (no despatch – TBC)",
       ],
     },
     {
@@ -191,7 +191,7 @@ const SCHEDULE = {
         { name: "Oliverrilli", order: { slug: "tue-29-dec", label: "Tue 29 Dec", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
       ],
-      extra: ["Cobble Lane – despatch (arrives next day)"],
+      extra: ["Cobble Lane – despatch (arrives next day) – TBC"],
       orders: [
         { supplier: "Oliverrilli", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
       ],
@@ -213,7 +213,7 @@ const SCHEDULE = {
         { name: "Oliverrilli fresh pasta", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "12pm", early: true } },
         { name: "Wright Brothers" },
       ],
-      extra: ["Cobble Lane – emergencies only despatch (arrives next day)"],
+      extra: ["Cobble Lane – emergencies only despatch (arrives next day) – TBC"],
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
         { supplier: "TMP", time: "4pm", early: true, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
@@ -241,7 +241,7 @@ const SCHEDULE = {
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
         { supplier: "Oliverrilli", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "thu-31-dec", label: "Thu 31 Dec" }] },
       ],
-      closed: ["Cobble Lane (no despatch)"],
+      closed: ["Cobble Lane (no despatch – TBC)"],
     },
     {
       slug: "fri-1-jan",
@@ -260,7 +260,7 @@ const SCHEDULE = {
         "Millers",
         "Oliverrilli (general & fresh pasta)",
         "Wright Brothers",
-        "Cobble Lane (no despatch)",
+        "Cobble Lane (no despatch – TBC)",
       ],
     },
     {
@@ -282,7 +282,7 @@ const SCHEDULE = {
       orders: [
         { supplier: "Oliverrilli", time: "8am (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
       ],
-      closed: ["Cobble Lane (no despatch)"],
+      closed: ["Cobble Lane (no despatch – TBC)"],
     },
     {
       slug: "sun-3-jan",
@@ -296,7 +296,7 @@ const SCHEDULE = {
       deliveries: [],
       extra: [],
       orders: [],
-      closed: ["TMP", "Millers", "Wright Brothers", "Cobble Lane (no despatch)"],
+      closed: ["TMP", "Millers", "Wright Brothers", "Cobble Lane (no despatch – TBC)"],
     },
     {
       slug: "mon-4-jan",
@@ -313,7 +313,7 @@ const SCHEDULE = {
         { name: "Oliverrilli", order: { slug: "mon-4-jan", label: "Mon 4 Jan", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
       ],
-      extra: ["Cobble Lane – normal despatch resumes (arrives next day)"],
+      extra: ["Cobble Lane – normal despatch resumes (arrives next day) – TBC"],
       orders: [
         { supplier: "Oliverrilli fresh pasta", time: "12pm", early: true, covers: [{ label: "Wed 6 Jan" }] },
         { supplier: "Oliverrilli", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
@@ -510,7 +510,8 @@ const SCHEDULE = {
         emails: []
       },
       notes: [
-        "Despatched by DPD Next Day, so a despatch arrives the next day."
+        "For emergencies: sent by DPD Next Day, so it arrives the day after despatch.",
+        "Christmas despatch days are TBC – to be confirmed by Cobble Lane, so check before relying on them."
       ],
       link: {
         label: "Price list",

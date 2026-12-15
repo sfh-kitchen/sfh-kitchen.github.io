@@ -379,6 +379,18 @@ const SCHEDULE = {
       ],
     },
     {
+      names: ["The Bread Factory · bread"],
+      who: "Customer Care (no named account manager)",
+      phones: [{ text: "Customer Care, 020 8457 2080", tel: "+442084572080" }],
+      emails: ["customercare@breadltd.co.uk"],
+      notes: [
+        "Ordered through the Bread Factory online portal.",
+        "No festive schedule published and no closures announced; they say they deliver every day of the year, bank holidays included. TBC – confirm 25, 26 Dec and 1 Jan with Customer Care.",
+        "Order 48 hours ahead. Changes by 13:00 two days before delivery (e.g. Thu 24 Dec, change by Tue 22 Dec 13:00).",
+        "Standing orders run Mon to Sat; none on Sundays.",
+      ],
+    },
+    {
       names: ["Cobble Lane Cured · DPD Next Day"],
       who: "",
       phones: [],

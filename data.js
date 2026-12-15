@@ -439,9 +439,9 @@ const SCHEDULE = {
     },
     {
       names: ["Harvey & Brockless"],
-      who: "Joe",
+      who: "Joe Holden",
       phones: [{ text: "Joe, 07795 011881", tel: "+447795011881" }],
-      emails: [],
+      emails: ["central@harveyandbrockless.co.uk", "joe.holden@harveyandbrockless.co.uk"],
       notes: [
         "Backup supplier for emergency orders.",
         "Christmas 2026 (own transport): deliveries as normal except no deliveries Sun 20 Dec, Fri 25 to Mon 28 Dec, Fri 1 Jan and Sun 3 Jan. Back as normal Sat 2 Jan and from Mon 4 Jan.",

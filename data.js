@@ -3,7 +3,7 @@
    despatch lines, order cut-offs, and the closed lists from those cards. */
 const SCHEDULE = {
   title: "Soho Farmhouse – Christmas & New Year Supplier Schedule 2026/27",
-  updated: "Last updated: 13 December 2026",
+  updated: "Last updated: 15 December 2026",
   footer: "Source: Soho Farmhouse supplier notices, updated 13 Dec 2026",
   days: [
     {
@@ -338,17 +338,21 @@ const SCHEDULE = {
       names: ["Millers · bakery"],
       who: "Millers Bespoke Bakery Ltd",
       phones: [{ text: "Paul Bitmead, 020 7720 1234", tel: "+442077201234" }],
-      emails: ["info@millersbakery.co.uk"],
+      emails: ["info@millersbakery.co.uk", "paul@millersbakery.co.uk"],
       notes: [
+        "Contacts: Paul and Sophie.",
         "Standing orders: contact Millers to amend.",
         "Office closed bank holidays and weekends; deliveries still run Mon 28 Dec and Sat 2 Jan.",
       ],
     },
     {
       names: ["Oliverrilli · general deliveries", "Oliverrilli · fresh pasta"],
-      who: "",
-      phones: [{ text: "Marta, Office 020 7627 0106", tel: "+442076270106" }],
-      emails: ["info@oliverrilli.com"],
+      who: "Claudio Verrilli",
+      phones: [
+        { text: "Marta, Office 020 7627 0106", tel: "+442076270106" },
+        { text: "Claudio, 07947 347854", tel: "+447947347854" },
+      ],
+      emails: ["info@oliverrilli.com", "claudio@oliverrilli.com"],
       notes: [
         "Delivered via TMP – arrives on TMP's van; Oliverrilli cut-offs below are to make TMP's run.",
         "General cut-off times: 24 Dec by 12pm; 29 & 30 Dec by 2pm; 31 Dec by 12pm; 2 Jan by 8am; 4 Jan by 2pm.",
@@ -357,10 +361,18 @@ const SCHEDULE = {
     },
     {
       names: ["Wright Brothers · fish"],
-      who: "",
-      phones: [{ text: "0207 403 9559", tel: "+442074039559" }],
-      emails: ["wholesale@thewrightbrothers.co.uk", "creditcontroller@thewrightbrothers.co.uk"],
+      who: "Coryn Fahey (main account manager)",
+      phones: [
+        { text: "0207 403 9559", tel: "+442074039559" },
+        { text: "Coryn, 07775 315461", tel: "+447775315461" },
+      ],
+      emails: [
+        "wholesale@thewrightbrothers.co.uk",
+        "creditcontroller@thewrightbrothers.co.uk",
+        "coryn.fahey@thewrightbrothers.co.uk",
+      ],
       notes: [
+        "For credits, email Coryn.",
         "Fish limited over festive period – discuss Christmas requirements with your Account Manager ASAP",
         "Oyster orders (Christmas & New Year oyster orders notice): pre-order only for week commencing 21st Dec through to and including week commencing 4th Jan. Order deadline by close of business: French oysters Mon 14 Dec 2026; UK & Irish oysters Tue 15 Dec 2026.",
       ],
@@ -379,16 +391,52 @@ const SCHEDULE = {
     {
       names: ["Woods Foodservice"],
       who: "",
-      phones: [],
-      emails: ["customerservice@woodsfoodservice.co.uk", "stefano@woodsfoodservice.co.uk"],
-      notes: ["Discrepancies and credits go to customer service; Stefano is the account rep.", "Christmas schedule not yet received."],
+      phones: [{ text: "Steve B, 07741 900108", tel: "+447741900108" }],
+      emails: ["customerservice@woodsfoodservice.co.uk", "stefano@woodsfoodservice.co.uk", "steveb@woodsfoodservice.co.uk"],
+      notes: ["Discrepancies and credits go to customer service; Stefano is the account rep.", "Account rep on annual leave 16 Dec to 4 Jan: email customer service or Steve B and cc the rep. Call Steve B on 07741 900108.", "Christmas schedule not yet received."],
     },
     {
       names: ["Select Meat"],
-      who: "",
-      phones: [{ text: "Office 020 7538 1288", tel: "+442075381288" }],
-      emails: ["orders@selectmeat.co.uk", "jack@selectmeat.co.uk", "info@selectmeat.co.uk"],
-      notes: ["Orders to orders@; Jack is the main contact; info@ for general enquiries.", "Christmas schedule not yet received."],
+      who: "Jack Griffin and James (account managers)",
+      phones: [
+        { text: "Office 020 7538 1288", tel: "+442075381288" },
+        { text: "Jack, 07534 279121", tel: "+447534279121" },
+        { text: "James, 07759 512550", tel: "+447759512550" },
+        { text: "Kirk Newbegin, 07955 205017", tel: "+447955205017" },
+      ],
+      emails: [
+        "orders@selectmeat.co.uk",
+        "jack@selectmeat.co.uk",
+        "james@selectmeat.co.uk",
+        "kirk@selectmeat.co.uk",
+        "credits@selectmeat.co.uk",
+        "info@selectmeat.co.uk",
+      ],
+      notes: ["Orders to orders@; Jack is the main contact; info@ for general enquiries.", "Credits: email credits@selectmeat.co.uk.", "Christmas schedule not yet received."],
+    },
+    {
+      names: ["Belazu"],
+      who: "Ollie Langston and Chris Winder",
+      phones: [
+        { text: "Ollie, 07892 792656", tel: "+447892792656" },
+        { text: "Chris Winder, 07960 861417", tel: "+447960861417" },
+      ],
+      emails: ["ollie@belazu.com", "sales@belazu.com"],
+      notes: ["Ollie is on WhatsApp Business, 08:00 to 17:00.", "Christmas schedule not yet received."],
+    },
+    {
+      names: ["Harvey & Brockless"],
+      who: "Joe",
+      phones: [{ text: "Joe, 07795 011881", tel: "+447795011881" }],
+      emails: [],
+      notes: ["Backup supplier for emergency orders.", "Christmas schedule not yet received."],
+    },
+    {
+      names: ["Kelmscott · meat"],
+      who: "Oliver",
+      phones: [{ text: "Oliver, 07979 155039", tel: "+447979155039" }],
+      emails: [],
+      notes: ["Backup supplier for emergency orders.", "Christmas schedule not yet received."],
     },
   ],
 };

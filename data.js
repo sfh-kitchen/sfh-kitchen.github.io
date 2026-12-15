@@ -15,7 +15,7 @@ const SCHEDULE = {
       iso: "2026-12-21",
       tag: "",
       kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }],
+      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }, { name: "Kelmscott" }],
       extra: [],
       orders: [
         { supplier: "TMP", time: "4pm", early: true, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
@@ -94,7 +94,7 @@ const SCHEDULE = {
         { supplier: "Millers", time: "12:00", early: true, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
         { supplier: "Oliverrilli", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
       ],
-      closed: ["Cobble Lane (no despatch – TBC)"],
+      closed: ["Cobble Lane (no despatch – TBC)", "Kelmscott"],
     },
     {
       slug: "fri-25-dec",
@@ -171,6 +171,7 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP", order: { slug: "wed-23-dec", label: "Wed 23 Dec", time: "4pm", early: true } },
         { name: "Millers", order: { slug: "wed-23-dec", label: "Wed 23 Dec", time: "", early: true } },
+        { name: "Kelmscott" },
       ],
       extra: [],
       orders: [],
@@ -249,7 +250,7 @@ const SCHEDULE = {
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
         { supplier: "Oliverrilli", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "thu-31-dec", label: "Thu 31 Dec" }] },
       ],
-      closed: ["Cobble Lane (no despatch – TBC)"],
+      closed: ["Cobble Lane (no despatch – TBC)", "Kelmscott"],
     },
     {
       slug: "fri-1-jan",
@@ -323,6 +324,7 @@ const SCHEDULE = {
         { name: "Oliverrilli", order: { slug: "mon-4-jan", label: "Mon 4 Jan", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
         { name: "Wright Brothers" },
         { name: "Harvey & Brockless" },
+        { name: "Kelmscott" },
       ],
       extra: ["Cobble Lane – normal despatch resumes (arrives next day) – TBC"],
       orders: [
@@ -561,7 +563,7 @@ const SCHEDULE = {
       notes: [
         "Discrepancies and credits go to customer service; Stefano is the account rep.",
         "Account rep on annual leave 16 Dec to 4 Jan: email customer service or Steve B and cc the rep. Call Steve B on 07741 900108.",
-        "Christmas schedule not yet received."
+        "Usually delivers Monday and Thursday. Christmas: no delivery Thu 24 Dec or Thu 31 Dec."
       ]
     },
     {

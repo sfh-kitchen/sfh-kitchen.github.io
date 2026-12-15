@@ -321,138 +321,390 @@ const SCHEDULE = {
       closed: [],
     },
   ],
+  // Contacts are grouped per person. A phone with whatsapp: true gets a WhatsApp button as well as a call button.
   contacts: [
     {
-      names: ["TMP (The Menu Partners)"],
+      names: [
+        "TMP (The Menu Partners)"
+      ],
       who: "Jack Keating, Senior Account Manager",
-      phones: [
-        { text: "01869 246 164", tel: "+441869246164" },
-        { text: "07768 584466", tel: "+447768584466" },
+      hideWho: true,
+      people: [
+        {
+          name: "Jack Keating",
+          role: "Senior Account Manager",
+          phone: {
+            text: "07768 584466",
+            tel: "+447768584466",
+            whatsapp: true
+          },
+          email: "jack.keating@the-menu.com"
+        }
       ],
-      emails: ["jack.keating@the-menu.com", "bicesterteam@the-menu.com"],
+      general: {
+        phones: [
+          {
+            label: "Office",
+            text: "01869 246 164",
+            tel: "+441869246164",
+            whatsapp: false
+          }
+        ],
+        emails: [
+          "bicesterteam@the-menu.com"
+        ]
+      },
       notes: [
-        "Order cut-offs: Mon 21 Dec by 4pm (for Thu 24 Dec); Wed 23 Dec by 4pm (for Mon 28 & Tue 29 Dec); Wed 30 Dec by 4pm (for Sat 2 Jan). Other days normal.",
-      ],
+        "Order cut-offs: Mon 21 Dec by 4pm (for Thu 24 Dec); Wed 23 Dec by 4pm (for Mon 28 & Tue 29 Dec); Wed 30 Dec by 4pm (for Sat 2 Jan). Other days normal."
+      ]
     },
     {
-      names: ["Millers · bakery"],
+      names: [
+        "Millers · bakery"
+      ],
       who: "Millers Bespoke Bakery Ltd",
-      phones: [{ text: "Paul Bitmead, 020 7720 1234", tel: "+442077201234" }],
-      emails: ["info@millersbakery.co.uk", "paul@millersbakery.co.uk"],
+      people: [
+        {
+          name: "Paul Bitmead",
+          role: "",
+          phone: {
+            text: "020 7720 1234",
+            tel: "+442077201234",
+            whatsapp: false
+          },
+          email: "paul@millersbakery.co.uk"
+        }
+      ],
+      general: {
+        phones: [],
+        emails: [
+          "info@millersbakery.co.uk"
+        ]
+      },
       notes: [
         "Contacts: Paul and Sophie.",
         "Standing orders: contact Millers to amend.",
-        "Office closed bank holidays and weekends; deliveries still run Mon 28 Dec and Sat 2 Jan.",
-      ],
+        "Office closed bank holidays and weekends; deliveries still run Mon 28 Dec and Sat 2 Jan."
+      ]
     },
     {
-      names: ["Oliverrilli · general deliveries", "Oliverrilli · fresh pasta"],
-      who: "Claudio Verrilli",
-      phones: [
-        { text: "Marta, Office 020 7627 0106", tel: "+442076270106" },
-        { text: "Claudio, 07947 347854", tel: "+447947347854" },
+      names: [
+        "Oliverrilli · general deliveries",
+        "Oliverrilli · fresh pasta"
       ],
-      emails: ["info@oliverrilli.com", "claudio@oliverrilli.com"],
+      who: "Claudio Verrilli",
+      hideWho: true,
+      people: [
+        {
+          name: "Claudio Verrilli",
+          role: "",
+          phone: {
+            text: "07947 347854",
+            tel: "+447947347854",
+            whatsapp: true
+          },
+          email: "claudio@oliverrilli.com"
+        },
+        {
+          name: "Marta",
+          role: "Office",
+          phone: {
+            text: "020 7627 0106",
+            tel: "+442076270106",
+            whatsapp: false
+          },
+          email: null
+        }
+      ],
+      general: {
+        phones: [],
+        emails: [
+          "info@oliverrilli.com"
+        ]
+      },
       notes: [
         "Delivered via TMP – arrives on TMP's van; Oliverrilli cut-offs below are to make TMP's run.",
         "General cut-off times: 24 Dec by 12pm; 29 & 30 Dec by 2pm; 31 Dec by 12pm; 2 Jan by 8am; 4 Jan by 2pm. TBC – order days still being confirmed with Oliverrilli, so check before relying on these.",
-        "Fresh pasta order cut-offs: Tue 22 Dec by 12pm (for 24 Dec & 30 Dec); Mon 4 Jan by 12pm (for 6 Jan).",
-      ],
+        "Fresh pasta order cut-offs: Tue 22 Dec by 12pm (for 24 Dec & 30 Dec); Mon 4 Jan by 12pm (for 6 Jan)."
+      ]
     },
     {
-      names: ["Wright Brothers · fish"],
+      names: [
+        "Wright Brothers · fish"
+      ],
       who: "Alice Bulkeley (Senior Sales Account Manager) and Linda Vaca Gonzalez (Customer Service Executive), Park Royal",
-      phones: [
-        { text: "0207 403 9559", tel: "+442074039559" },
-        { text: "Linda, 07551 525010", tel: "+447551525010" },
+      hideWho: true,
+      location: "Park Royal",
+      people: [
+        {
+          name: "Alice Bulkeley",
+          role: "Senior Sales Account Manager",
+          phone: null,
+          email: "alice.bulkeley@thewrightbrothers.co.uk"
+        },
+        {
+          name: "Linda Vaca Gonzalez",
+          role: "Customer Service Executive",
+          phone: {
+            text: "07551 525010",
+            tel: "+447551525010",
+            whatsapp: true
+          },
+          email: "linda.vacagonzalez@thewrightbrothers.co.uk"
+        }
       ],
-      emails: [
-        "wholesale@thewrightbrothers.co.uk",
-        "creditcontroller@thewrightbrothers.co.uk",
-        "alice.bulkeley@thewrightbrothers.co.uk",
-        "linda.vacagonzalez@thewrightbrothers.co.uk",
-      ],
+      general: {
+        phones: [
+          {
+            label: "Main line",
+            text: "0207 403 9559",
+            tel: "+442074039559",
+            whatsapp: false
+          }
+        ],
+        emails: [
+          "wholesale@thewrightbrothers.co.uk",
+          "creditcontroller@thewrightbrothers.co.uk"
+        ]
+      },
       notes: [
         "For credits, email creditcontroller@thewrightbrothers.co.uk.",
         "Fish limited over festive period – discuss Christmas requirements with your Account Manager ASAP",
-        "Oyster orders (Christmas & New Year oyster orders notice): pre-order only for week commencing 21st Dec through to and including week commencing 4th Jan. Order deadline by close of business: French oysters Mon 14 Dec 2026; UK & Irish oysters Tue 15 Dec 2026.",
-      ],
+        "Oyster orders (Christmas & New Year oyster orders notice): pre-order only for week commencing 21st Dec through to and including week commencing 4th Jan. Order deadline by close of business: French oysters Mon 14 Dec 2026; UK & Irish oysters Tue 15 Dec 2026."
+      ]
     },
     {
-      names: ["The Bread Factory · bread"],
+      names: [
+        "The Bread Factory · bread"
+      ],
       who: "Customer Care (no named account manager)",
-      phones: [{ text: "Customer Care, 020 8457 2080", tel: "+442084572080" }],
-      emails: ["customercare@breadltd.co.uk"],
+      people: [],
+      general: {
+        phones: [
+          {
+            label: "Customer Care",
+            text: "020 8457 2080",
+            tel: "+442084572080",
+            whatsapp: false
+          }
+        ],
+        emails: [
+          "customercare@breadltd.co.uk"
+        ]
+      },
       notes: [
         "Ordered through the Bread Factory online portal.",
         "No festive schedule published and no closures announced; they say they deliver every day of the year, bank holidays included. TBC – confirm 25, 26 Dec and 1 Jan with Customer Care.",
         "Order 48 hours ahead. Changes by 13:00 two days before delivery (e.g. Thu 24 Dec, change by Tue 22 Dec 13:00).",
-        "Standing orders run Mon to Sat; none on Sundays.",
-      ],
+        "Standing orders run Mon to Sat; none on Sundays."
+      ]
     },
     {
-      names: ["Cobble Lane Cured · DPD Next Day"],
+      names: [
+        "Cobble Lane Cured · DPD Next Day"
+      ],
       who: "",
-      phones: [],
-      emails: [],
-      notes: ["Despatched by DPD Next Day, so a despatch arrives the next day."],
+      people: [],
+      general: {
+        phones: [],
+        emails: []
+      },
+      notes: [
+        "Despatched by DPD Next Day, so a despatch arrives the next day."
+      ],
       link: {
         label: "Price list",
-        href: "https://us.list-manage.com/pi2OPXqOsTm?e=111d92d36a&c2id=1a965cdcb70a0d799b6c061c153d5e44",
-      },
+        href: "https://us.list-manage.com/pi2OPXqOsTm?e=111d92d36a&c2id=1a965cdcb70a0d799b6c061c153d5e44"
+      }
     },
     {
-      names: ["Woods Foodservice"],
+      names: [
+        "Woods Foodservice"
+      ],
       who: "",
-      phones: [{ text: "Steve B, 07741 900108", tel: "+447741900108" }],
-      emails: ["customerservice@woodsfoodservice.co.uk", "stefano@woodsfoodservice.co.uk", "steveb@woodsfoodservice.co.uk"],
-      notes: ["Discrepancies and credits go to customer service; Stefano is the account rep.", "Account rep on annual leave 16 Dec to 4 Jan: email customer service or Steve B and cc the rep. Call Steve B on 07741 900108.", "Christmas schedule not yet received."],
+      people: [
+        {
+          name: "Steve B",
+          role: "",
+          phone: {
+            text: "07741 900108",
+            tel: "+447741900108",
+            whatsapp: true
+          },
+          email: "steveb@woodsfoodservice.co.uk"
+        },
+        {
+          name: "Stefano",
+          role: "Account rep",
+          phone: null,
+          email: "stefano@woodsfoodservice.co.uk"
+        }
+      ],
+      general: {
+        phones: [],
+        emails: [
+          "customerservice@woodsfoodservice.co.uk"
+        ]
+      },
+      notes: [
+        "Discrepancies and credits go to customer service; Stefano is the account rep.",
+        "Account rep on annual leave 16 Dec to 4 Jan: email customer service or Steve B and cc the rep. Call Steve B on 07741 900108.",
+        "Christmas schedule not yet received."
+      ]
     },
     {
-      names: ["Select Meat"],
+      names: [
+        "Select Meat"
+      ],
       who: "Jack Griffin and James (account managers)",
-      phones: [
-        { text: "Office 020 7538 1288", tel: "+442075381288" },
-        { text: "Jack, 07534 279121", tel: "+447534279121" },
-        { text: "James, 07759 512550", tel: "+447759512550" },
-        { text: "Kirk Newbegin, 07955 205017", tel: "+447955205017" },
+      hideWho: true,
+      people: [
+        {
+          name: "Jack Griffin",
+          role: "Account manager (main contact)",
+          phone: {
+            text: "07534 279121",
+            tel: "+447534279121",
+            whatsapp: true
+          },
+          email: "jack@selectmeat.co.uk"
+        },
+        {
+          name: "James",
+          role: "Account manager",
+          phone: {
+            text: "07759 512550",
+            tel: "+447759512550",
+            whatsapp: true
+          },
+          email: "james@selectmeat.co.uk"
+        },
+        {
+          name: "Kirk Newbegin",
+          role: "",
+          phone: {
+            text: "07955 205017",
+            tel: "+447955205017",
+            whatsapp: true
+          },
+          email: "kirk@selectmeat.co.uk"
+        }
       ],
-      emails: [
-        "orders@selectmeat.co.uk",
-        "jack@selectmeat.co.uk",
-        "james@selectmeat.co.uk",
-        "kirk@selectmeat.co.uk",
-        "credits@selectmeat.co.uk",
-        "info@selectmeat.co.uk",
-      ],
-      notes: ["Orders to orders@; Jack is the main contact; info@ for general enquiries.", "Credits: email credits@selectmeat.co.uk.", "Christmas schedule not yet received."],
+      general: {
+        phones: [
+          {
+            label: "Office",
+            text: "020 7538 1288",
+            tel: "+442075381288",
+            whatsapp: false
+          }
+        ],
+        emails: [
+          "orders@selectmeat.co.uk",
+          "credits@selectmeat.co.uk",
+          "info@selectmeat.co.uk"
+        ]
+      },
+      notes: [
+        "Orders to orders@; Jack is the main contact; info@ for general enquiries.",
+        "Credits: email credits@selectmeat.co.uk.",
+        "Christmas schedule not yet received."
+      ]
     },
     {
-      names: ["Belazu"],
+      names: [
+        "Belazu"
+      ],
       who: "Ollie Langston and Chris Winder",
-      phones: [
-        { text: "Ollie, 07892 792656", tel: "+447892792656" },
-        { text: "Chris Winder, 07960 861417", tel: "+447960861417" },
+      hideWho: true,
+      people: [
+        {
+          name: "Ollie Langston",
+          role: "",
+          phone: {
+            text: "07892 792656",
+            tel: "+447892792656",
+            whatsapp: true
+          },
+          email: "ollie@belazu.com"
+        },
+        {
+          name: "Chris Winder",
+          role: "",
+          phone: {
+            text: "07960 861417",
+            tel: "+447960861417",
+            whatsapp: true
+          },
+          email: null
+        }
       ],
-      emails: ["ollie@belazu.com", "sales@belazu.com"],
-      notes: ["Ollie is on WhatsApp Business, 08:00 to 17:00.", "Christmas schedule not yet received."],
+      general: {
+        phones: [],
+        emails: [
+          "sales@belazu.com"
+        ]
+      },
+      notes: [
+        "Ollie is on WhatsApp Business, 08:00 to 17:00.",
+        "Christmas schedule not yet received."
+      ]
     },
     {
-      names: ["Harvey & Brockless"],
+      names: [
+        "Harvey & Brockless"
+      ],
       who: "Joe Holden",
-      phones: [{ text: "Joe, 07795 011881", tel: "+447795011881" }],
-      emails: ["central@harveyandbrockless.co.uk", "joe.holden@harveyandbrockless.co.uk"],
+      hideWho: true,
+      people: [
+        {
+          name: "Joe Holden",
+          role: "",
+          phone: {
+            text: "07795 011881",
+            tel: "+447795011881",
+            whatsapp: true
+          },
+          email: "joe.holden@harveyandbrockless.co.uk"
+        }
+      ],
+      general: {
+        phones: [],
+        emails: [
+          "central@harveyandbrockless.co.uk"
+        ]
+      },
       notes: [
         "Backup supplier for emergency orders.",
-        "Christmas 2026 (own transport): deliveries as normal except no deliveries Sun 20 Dec, Fri 25 to Mon 28 Dec, Fri 1 Jan and Sun 3 Jan. Back as normal Sat 2 Jan and from Mon 4 Jan.",
-      ],
+        "Christmas 2026 (own transport): deliveries as normal except no deliveries Sun 20 Dec, Fri 25 to Mon 28 Dec, Fri 1 Jan and Sun 3 Jan. Back as normal Sat 2 Jan and from Mon 4 Jan."
+      ]
     },
     {
-      names: ["Kelmscott · meat"],
+      names: [
+        "Kelmscott · meat"
+      ],
       who: "Oliver",
-      phones: [{ text: "Oliver, 07979 155039", tel: "+447979155039" }],
-      emails: [],
-      notes: ["Backup supplier for emergency orders.", "Christmas schedule not yet received."],
-    },
+      hideWho: true,
+      people: [
+        {
+          name: "Oliver",
+          role: "",
+          phone: {
+            text: "07979 155039",
+            tel: "+447979155039",
+            whatsapp: true
+          },
+          email: null
+        }
+      ],
+      general: {
+        phones: [],
+        emails: []
+      },
+      notes: [
+        "Backup supplier for emergency orders.",
+        "Christmas schedule not yet received."
+      ]
+    }
   ],
 };

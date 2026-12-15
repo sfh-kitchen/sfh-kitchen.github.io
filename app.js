@@ -47,6 +47,7 @@ function sourceLine() {
 
 function brandBar() {
   return el("header", { class: "brandbar" }, [
+    decor("tree", "corner"),
     el("p", { class: "brand" }, ["Soho Farmhouse"]),
     el("p", { class: "brand-sub" }, ["Christmas & New Year Supplier Schedule 2026/27"]),
   ]);
@@ -184,6 +185,8 @@ function buildIndex() {
 
   return el("main", { "data-view": "index" }, [
     el("header", { class: "index-head" }, [
+      decor("tree", "corner"),
+      decor("wreath", "title-wreath"),
       el("p", { class: "eyebrow" }, ["Soho Farmhouse"]),
       el("h1", null, ["Christmas & New Year", el("br"), "Supplier Schedule 2026/27"]),
       el("p", { class: "updated" }, [SCHEDULE.updated]),
@@ -236,31 +239,82 @@ function linkLabel(href) {
   );
 }
 
+const SVG_NS = "http://www.w3.org/2000/svg";
+
+function svg(markup, className, viewBox) {
+  const wrap = el("span", { class: className, "aria-hidden": "true" });
+  wrap.innerHTML = '<svg xmlns="' + SVG_NS + '" viewBox="' + viewBox + '" focusable="false">' + markup + "</svg>";
+  return wrap;
+}
+
+const ICON_WHATSAPP =
+  '<path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.47 15.02L2 22l5.1-1.34A9.9 9.9 0 1 0 12.04 2Zm0 18.1c-1.5 0-2.97-.4-4.25-1.17l-.3-.18-3.03.8.81-2.95-.2-.31a8.1 8.1 0 1 1 6.97 3.81Zm4.44-6.07c-.24-.12-1.44-.71-1.66-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.77.96-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.8-.2-.47-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.51.1.46-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/>';
+const ICON_PHONE =
+  '<path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1l-2.2 2.2Z"/>';
+const ICON_MAIL =
+  '<path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4.6 7H4v.4l8 5.6 8-5.6V7h-.6L12 12.2ZM4 9.8V17h16V9.8l-8 5.6-8-5.6Z"/>';
+
+function waLink(tel) {
+  return "https://wa.me/" + tel.replace(/\D/g, "");
+}
+
+function iconButton(cls, href, icon, label, aria, external) {
+  return el(
+    "a",
+    {
+      class: "act " + cls,
+      href,
+      "aria-label": aria,
+      target: external ? "_blank" : null,
+      rel: external ? "noopener noreferrer" : null,
+    },
+    [svg(icon, "ico", "0 0 24 24"), el("span", null, [label])]
+  );
+}
+
+function phoneBlock(phone) {
+  const buttons = [];
+  if (phone.whatsapp) {
+    buttons.push(iconButton("wa", waLink(phone.tel), ICON_WHATSAPP, "WhatsApp", "WhatsApp " + phone.text, true));
+  }
+  buttons.push(iconButton("call", "tel:" + phone.tel, ICON_PHONE, "Call", "Call " + phone.text, false));
+  return [
+    el("p", { class: "num" }, [(phone.label ? phone.label + " · " : "") + phone.text]),
+    el("div", { class: "act-row" }, buttons),
+  ];
+}
+
+function emailButton(email) {
+  return el("a", { class: "act mail", href: "mailto:" + email, "aria-label": "Email " + email }, [
+    svg(ICON_MAIL, "ico", "0 0 24 24"),
+    el("span", { class: "addr" }, [email]),
+  ]);
+}
+
+function personBlock(person) {
+  const kids = [el("p", { class: "pname" }, [person.name])];
+  if (person.role) kids.push(el("p", { class: "prole" }, [person.role]));
+  if (person.phone) kids.push(...phoneBlock(person.phone));
+  if (person.email) kids.push(el("div", { class: "mail-row" }, [emailButton(person.email)]));
+  return el("section", { class: "person" }, kids);
+}
+
+function generalBlock(general) {
+  if (!general || (!general.phones.length && !general.emails.length)) return null;
+  const kids = [el("p", { class: "pname" }, ["General"])];
+  for (const phone of general.phones) kids.push(...phoneBlock(phone));
+  if (general.emails.length) {
+    kids.push(el("div", { class: "mail-row" }, general.emails.map(emailButton)));
+  }
+  return el("section", { class: "person general" }, kids);
+}
+
 function contactCard(supplier) {
   const kids = supplier.names.map((name) => el("h2", null, [name]));
-  if (supplier.who) kids.push(el("p", { class: "who" }, [supplier.who]));
-  if (supplier.phones.length) {
-    kids.push(
-      el(
-        "div",
-        { class: "phone-row" },
-        supplier.phones.map((phone) =>
-          el("a", { href: "tel:" + phone.tel, "aria-label": "Call " + phone.text }, [phone.text])
-        )
-      )
-    );
-  }
-  if (supplier.emails.length) {
-    kids.push(
-      el(
-        "div",
-        { class: "mail-row" },
-        supplier.emails.map((email) =>
-          el("a", { href: "mailto:" + email, "aria-label": "Email " + email }, [email])
-        )
-      )
-    );
-  }
+  if (supplier.who && !supplier.hideWho) kids.push(el("p", { class: "who" }, [supplier.who]));
+  if (supplier.location) kids.push(el("p", { class: "who" }, [supplier.location]));
+  for (const person of supplier.people) kids.push(personBlock(person));
+  kids.push(generalBlock(supplier.general));
   for (const note of supplier.notes) kids.push(el("p", { class: "note" }, [note]));
   if (supplier.link) {
     kids.push(
@@ -280,12 +334,43 @@ function contactCard(supplier) {
   return el("article", { class: "supplier" }, kids);
 }
 
+const DECOR_TREE =
+  '<path fill="#4f9f6c" d="M32 4 16 26h8L10 44h10L6 60h52L44 44h10L40 26h8L32 4Z"/>' +
+  '<path fill="#2e7d4f" d="M32 4 48 26h-8l14 18H44l14 16H32V4Z" opacity=".55"/>' +
+  '<rect x="27" y="60" width="10" height="8" rx="1.5" fill="#7a4a24"/>' +
+  '<path fill="#f3c94a" d="m32 0 1.9 3.8 4.1.6-3 2.9.7 4.1L32 9.4l-3.7 2 .7-4.1-3-2.9 4.1-.6L32 0Z"/>' +
+  '<circle cx="26" cy="34" r="2.6" fill="#c8323c"/><circle cx="38" cy="30" r="2.4" fill="#f3c94a"/>' +
+  '<circle cx="24" cy="50" r="2.8" fill="#f3c94a"/><circle cx="40" cy="52" r="2.8" fill="#c8323c"/><circle cx="32" cy="44" r="2.4" fill="#c8323c"/>';
+
+const DECOR_WREATH =
+  '<circle cx="32" cy="32" r="21" fill="none" stroke="#4f9f6c" stroke-width="11"/>' +
+  '<circle cx="32" cy="32" r="21" fill="none" stroke="#7cc592" stroke-width="5" stroke-dasharray="4 5"/>' +
+  '<circle cx="19" cy="22" r="2.6" fill="#c8323c"/><circle cx="46" cy="24" r="2.6" fill="#c8323c"/>' +
+  '<circle cx="14" cy="38" r="2.4" fill="#f3c94a"/><circle cx="50" cy="40" r="2.4" fill="#f3c94a"/>' +
+  '<path fill="#c8323c" d="M32 51 22 58l-2-11 12 4Zm0 0 10 7 2-11-12 4Z"/>' +
+  '<circle cx="32" cy="51" r="3" fill="#a8222c"/>';
+
+const DECOR_CANE =
+  '<path d="M20 58V22a10 10 0 0 1 20 0" fill="none" stroke="#f4f1ea" stroke-width="9" stroke-linecap="round"/>' +
+  '<path d="M20 58V22a10 10 0 0 1 20 0" fill="none" stroke="#c8323c" stroke-width="9" stroke-linecap="round" stroke-dasharray="6 6"/>';
+
+function decor(kind, cls) {
+  if (kind === "tree") return svg(DECOR_TREE, "decor decor-tree " + (cls || ""), "0 0 64 70");
+  if (kind === "wreath") return svg(DECOR_WREATH, "decor decor-wreath " + (cls || ""), "0 0 64 64");
+  return svg(DECOR_CANE, "decor decor-cane " + (cls || ""), "0 0 60 64");
+}
+
+function candyDivider() {
+  return el("div", { class: "candy-rule", "aria-hidden": "true" });
+}
+
 function buildContacts() {
   return el("main", { "data-view": "contacts" }, [
     brandBar(),
     toolbar(),
     dayStrip(""),
-    el("h1", { class: "contacts-title" }, ["Supplier contacts & key notes"]),
+    el("h1", { class: "contacts-title" }, [decor("cane", "title-cane"), "Supplier contacts & key notes"]),
+    candyDivider(),
     ...SCHEDULE.contacts.map(contactCard),
     sourceLine(),
   ]);

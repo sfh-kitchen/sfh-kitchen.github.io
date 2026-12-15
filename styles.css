@@ -628,3 +628,116 @@ button:focus-visible {
   .tile .bd { font-size: 11px; }
   .day-banner h1 { font-size: 22px; }
 }
+
+/* Festive decoration */
+.index-head,
+.brandbar { position: relative; overflow: hidden; }
+
+.decor { display: inline-block; pointer-events: none; }
+.decor svg { display: block; width: 100%; height: 100%; }
+
+.decor-tree.corner {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  width: 34px;
+  height: 37px;
+  opacity: 0.95;
+}
+
+.decor-wreath.title-wreath {
+  display: block;
+  width: 46px;
+  height: 46px;
+  margin: 0 auto 4px;
+}
+
+.title-cane {
+  width: 18px;
+  height: 20px;
+  margin-right: 8px;
+  vertical-align: -3px;
+}
+
+.brandbar .brand,
+.brandbar .brand-sub { padding-right: 44px; }
+
+.candy-rule {
+  height: 6px;
+  margin: 0 14px 12px;
+  border-radius: 6px;
+  background: repeating-linear-gradient(135deg, #c8323c 0 8px, #f4f1ea 8px 16px);
+  border: 1px solid #e4ddd0;
+}
+
+/* Contacts grouped per person */
+.supplier .person {
+  margin-top: 10px;
+  padding: 10px 10px 10px;
+  border-radius: 12px;
+  background: #faf8f3;
+  border: 1px solid var(--line);
+}
+
+.supplier .person.general { background: #f4f1ea; border-style: dashed; }
+
+.pname {
+  margin: 0;
+  color: var(--navy);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.prole {
+  margin: 1px 0 0;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.3;
+}
+
+.num {
+  margin: 6px 0 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.act-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.act {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.act .ico { display: inline-flex; width: 22px; height: 22px; flex: none; }
+.act .ico svg { width: 100%; height: 100%; display: block; }
+
+.act-row .act { flex: 1 1 0; }
+
+.act.wa { background: #25d366; color: #073b1c; }
+.act.wa .ico { color: #073b1c; }
+.act.call { background: var(--navy); color: var(--white); }
+.act.mail {
+  justify-content: flex-start;
+  width: 100%;
+  background: var(--white);
+  color: var(--navy);
+  border: 1px solid var(--line);
+  font-size: 14.5px;
+}
+.act.mail .addr { overflow-wrap: anywhere; min-width: 0; }
+
+.supplier .person .mail-row { margin-top: 6px; flex-direction: column; gap: 6px; }
+.supplier .person .mail-row a { min-height: 44px; }

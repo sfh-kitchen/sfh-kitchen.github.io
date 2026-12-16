@@ -23,6 +23,9 @@ const SCHEDULE = {
           "name": "Millers"
         },
         {
+          "name": "The Bread Factory"
+        },
+        {
           "name": "Wright Brothers"
         },
         {
@@ -68,7 +71,7 @@ const SCHEDULE = {
         },
         {
           "supplier": "Oliverrilli (general & fresh pasta)",
-          "time": "",
+          "time": "1pm",
           "early": true,
           "covers": [
             {
@@ -103,6 +106,9 @@ const SCHEDULE = {
         },
         {
           "name": "Millers"
+        },
+        {
+          "name": "The Bread Factory"
         },
         {
           "name": "Wright Brothers"
@@ -150,6 +156,9 @@ const SCHEDULE = {
         },
         {
           "name": "Millers"
+        },
+        {
+          "name": "The Bread Factory"
         },
         {
           "name": "Wright Brothers"
@@ -237,6 +246,9 @@ const SCHEDULE = {
           }
         },
         {
+          "name": "The Bread Factory"
+        },
+        {
           "name": "Wright Brothers"
         },
         {
@@ -256,7 +268,7 @@ const SCHEDULE = {
           "order": {
             "slug": "mon-21-dec",
             "label": "Mon 21 Dec",
-            "time": "",
+            "time": "1pm",
             "early": true
           }
         }
@@ -271,21 +283,6 @@ const SCHEDULE = {
             {
               "slug": "tue-29-dec",
               "label": "Tue 29 Dec"
-            }
-          ]
-        },
-        {
-          "supplier": "Oliverrilli",
-          "time": "12pm",
-          "early": true,
-          "covers": [
-            {
-              "slug": "wed-30-dec",
-              "label": "Wed 30 Dec"
-            },
-            {
-              "slug": "thu-31-dec",
-              "label": "Thu 31 Dec"
             }
           ]
         }
@@ -304,7 +301,11 @@ const SCHEDULE = {
       "iso": "2026-12-25",
       "tag": "Christmas Day",
       "kind": "festive",
-      "deliveries": [],
+      "deliveries": [
+        {
+          "name": "The Bread Factory"
+        }
+      ],
       "extra": [],
       "orders": [],
       "closed": [
@@ -328,7 +329,11 @@ const SCHEDULE = {
       "iso": "2026-12-26",
       "tag": "Boxing Day",
       "kind": "festive",
-      "deliveries": [],
+      "deliveries": [
+        {
+          "name": "The Bread Factory"
+        }
+      ],
       "extra": [],
       "orders": [],
       "closed": [
@@ -364,7 +369,8 @@ const SCHEDULE = {
         "Belazu",
         "Woods",
         "Select Meat",
-        "Oliverrilli"
+        "Oliverrilli",
+        "The Bread Factory"
       ]
     },
     {
@@ -396,11 +402,14 @@ const SCHEDULE = {
           }
         },
         {
+          "name": "The Bread Factory"
+        },
+        {
           "name": "Oliverrilli (via TMP)",
           "order": {
             "slug": "mon-21-dec",
             "label": "Mon 21 Dec",
-            "time": "",
+            "time": "1pm",
             "early": true
           }
         }
@@ -445,6 +454,9 @@ const SCHEDULE = {
           }
         },
         {
+          "name": "The Bread Factory"
+        },
+        {
           "name": "Wright Brothers"
         },
         {
@@ -461,7 +473,7 @@ const SCHEDULE = {
           "order": {
             "slug": "mon-21-dec",
             "label": "Mon 21 Dec",
-            "time": "",
+            "time": "1pm",
             "early": true
           }
         }
@@ -473,6 +485,17 @@ const SCHEDULE = {
         {
           "supplier": "Oliverrilli",
           "time": "2pm",
+          "early": true,
+          "covers": [
+            {
+              "slug": "thu-31-dec",
+              "label": "Thu 31 Dec"
+            }
+          ]
+        },
+        {
+          "supplier": "Oliverrilli",
+          "time": "1pm",
           "early": true,
           "covers": [
             {
@@ -509,6 +532,9 @@ const SCHEDULE = {
           "name": "Millers"
         },
         {
+          "name": "The Bread Factory"
+        },
+        {
           "name": "Wright Brothers"
         },
         {
@@ -528,15 +554,6 @@ const SCHEDULE = {
         },
         {
           "name": "Select Meat"
-        },
-        {
-          "name": "Oliverrilli (via TMP)",
-          "order": {
-            "slug": "thu-24-dec",
-            "label": "Thu 24 Dec",
-            "time": "12pm",
-            "early": true
-          }
         }
       ],
       "extra": [
@@ -566,7 +583,9 @@ const SCHEDULE = {
           ]
         }
       ],
-      "closed": []
+      "closed": [
+        "Oliverrilli"
+      ]
     },
     {
       "slug": "thu-31-dec",
@@ -589,6 +608,9 @@ const SCHEDULE = {
         },
         {
           "name": "Millers"
+        },
+        {
+          "name": "The Bread Factory"
         },
         {
           "name": "Wright Brothers"
@@ -614,9 +636,9 @@ const SCHEDULE = {
         {
           "name": "Oliverrilli (via TMP)",
           "order": {
-            "slug": "thu-24-dec",
-            "label": "Thu 24 Dec",
-            "time": "12pm",
+            "slug": "tue-29-dec",
+            "label": "Tue 29 Dec",
+            "time": "2pm",
             "early": true
           }
         }
@@ -626,17 +648,6 @@ const SCHEDULE = {
         {
           "supplier": "Millers",
           "time": "",
-          "early": true,
-          "covers": [
-            {
-              "slug": "mon-4-jan",
-              "label": "Mon 4 Jan"
-            }
-          ]
-        },
-        {
-          "supplier": "Oliverrilli",
-          "time": "12pm",
           "early": true,
           "covers": [
             {
@@ -660,7 +671,11 @@ const SCHEDULE = {
       "iso": "2027-01-01",
       "tag": "New Year's Day",
       "kind": "festive",
-      "deliveries": [],
+      "deliveries": [
+        {
+          "name": "The Bread Factory"
+        }
+      ],
       "extra": [],
       "orders": [],
       "closed": [
@@ -704,6 +719,9 @@ const SCHEDULE = {
           }
         },
         {
+          "name": "The Bread Factory"
+        },
+        {
           "name": "Wright Brothers"
         },
         {
@@ -717,7 +735,7 @@ const SCHEDULE = {
           "order": {
             "slug": "tue-29-dec",
             "label": "Tue 29 Dec",
-            "time": "2pm",
+            "time": "1pm",
             "early": true
           }
         }
@@ -749,7 +767,8 @@ const SCHEDULE = {
         "Harvey & Brockless",
         "Belazu",
         "Select Meat",
-        "Oliverrilli"
+        "Oliverrilli",
+        "The Bread Factory"
       ]
     },
     {
@@ -781,6 +800,9 @@ const SCHEDULE = {
           }
         },
         {
+          "name": "The Bread Factory"
+        },
+        {
           "name": "Wright Brothers"
         },
         {
@@ -800,21 +822,22 @@ const SCHEDULE = {
         },
         {
           "name": "Woods"
-        },
-        {
-          "name": "Oliverrilli (via TMP)",
-          "order": {
-            "slug": "thu-31-dec",
-            "label": "Thu 31 Dec",
-            "time": "12pm",
-            "early": true
-          }
         }
       ],
       "extra": [
         "Cobble Lane – normal despatch resumes (arrives next day) – TBC"
       ],
       "orders": [
+        {
+          "supplier": "Oliverrilli",
+          "time": "2pm",
+          "early": true,
+          "covers": [
+            {
+              "label": "Tue 5 Jan"
+            }
+          ]
+        },
         {
           "supplier": "Oliverrilli fresh pasta",
           "time": "12pm",
@@ -826,7 +849,9 @@ const SCHEDULE = {
           ]
         }
       ],
-      "closed": []
+      "closed": [
+        "Oliverrilli"
+      ]
     }
   ],
   "contacts": [
@@ -934,8 +959,10 @@ const SCHEDULE = {
       },
       "notes": [
         "Delivered via TMP – arrives on TMP's van, so order early enough to make TMP's run.",
-        "Christmas (safest order dates): order Mon 21 Dec for delivery Thu 24, Mon 28 and Tue 29 Dec (general & fresh pasta); Thu 24 Dec by 12pm for Wed 30 & Thu 31 Dec; Tue 29 Dec by 2pm for Sat 2 Jan; Thu 31 Dec by 12pm for Mon 4 Jan.",
-        "Fresh pasta has an 8–10 day shelf life, so order quantities with that in mind. Fresh pasta for Wed 6 Jan: order Mon 4 Jan by 12pm."
+        "Christmas cut-offs: order Mon 21 Dec by 1pm for Thu 24, Mon 28 & Tue 29 Dec; Tue 29 Dec by 2pm for Thu 31 Dec; Tue 29 Dec by 1pm for Sat 2 Jan; Mon 4 Jan by 2pm for Tue 5 Jan.",
+        "No Olivieri deliveries Wed 30 Dec or Mon 4 Jan (TMP still runs those days).",
+        "Fresh pasta has an 8–10 day shelf life, so order quantities with that in mind. Fresh pasta for Wed 6 Jan: order Mon 4 Jan by 12pm.",
+        "TMP is working shorter hours, so send orders earlier where you can."
       ]
     },
     {
@@ -1004,8 +1031,10 @@ const SCHEDULE = {
       },
       "notes": [
         "Ordered through the Bread Factory online portal.",
-        "No festive schedule published and no closures announced; they say they deliver every day of the year, bank holidays included. TBC – confirm 25, 26 Dec and 1 Jan with Customer Care.",
-        "Order 48 hours ahead. Changes by 13:00 two days before delivery (e.g. Thu 24 Dec, change by Tue 22 Dec 13:00).",
+        "They bake and deliver every day of the year, including Fri 25 Dec as usual. If road closures affect the site, they will get in touch.",
+        "Gluten-free bakery closed Thu 24 – Sun 27 Dec; GF deliveries resume as normal from Mon 28 Dec. Remove GF products from standing orders for those dates, or you will be charged for deliveries they cannot fulfil.",
+        "Customer Care closed Fri 25 Dec and Fri 1 Jan. Normal hours: Mon–Fri email 7am–4pm, phone 7am–1pm; weekends email 7am–4pm, phone 7am–12pm. Sat 26 Dec: email 7am–2pm, phone 7am–12pm. Mon 28 Dec: email 7am–4pm, phone 7am–12pm.",
+        "Ordering as usual through the festive period. Allow a 48-hour lead time: order by 2pm Mon–Fri and by 12.30pm Sat–Sun.",
         "Standing orders run Mon to Sat; none on Sundays."
       ]
     },

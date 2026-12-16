@@ -3,7 +3,7 @@
    despatch lines, order cut-offs, and the closed lists from those cards. */
 const SCHEDULE = {
   title: "Soho Farmhouse – Christmas & New Year Supplier Schedule 2026/27",
-  updated: "Last updated: 15 December 2026",
+  updated: "Last updated: 16 December 2026",
   footer: "Source: Soho Farmhouse supplier notices, updated 13 Dec 2026",
   days: [
     {
@@ -15,10 +15,11 @@ const SCHEDULE = {
       iso: "2026-12-21",
       tag: "",
       kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }, { name: "Kelmscott" }],
+      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }, { name: "Kelmscott" }, { name: "Belazu" }, { name: "Woods" }],
       extra: [],
       orders: [
         { supplier: "TMP", time: "4pm", early: true, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
+        { supplier: "Belazu", time: "12pm", early: true, covers: [{ slug: "wed-30-dec", label: "Wed 30 Dec" }, { slug: "thu-31-dec", label: "Thu 31 Dec" }] },
       ],
       closed: [],
     },
@@ -31,7 +32,7 @@ const SCHEDULE = {
       iso: "2026-12-22",
       tag: "",
       kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }],
+      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }, { name: "Belazu" }, { name: "Woods" }],
       extra: ["Cobble Lane – last despatch before Christmas (arrives next day) – TBC"],
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
@@ -56,7 +57,7 @@ const SCHEDULE = {
       iso: "2026-12-23",
       tag: "",
       kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }],
+      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }, { name: "Belazu" }, { name: "Woods" }],
       extra: [],
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "mon-28-dec", label: "Mon 28 Dec" }] },
@@ -69,6 +70,7 @@ const SCHEDULE = {
             { slug: "tue-29-dec", label: "Tue 29 Dec" },
           ],
         },
+        { supplier: "Belazu", time: "12pm", early: true, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
       ],
       closed: ["Cobble Lane (no despatch – TBC)"],
     },
@@ -84,15 +86,18 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP", order: { slug: "mon-21-dec", label: "Mon 21 Dec", time: "4pm", early: true } },
         { name: "Millers", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "", early: true } },
-        { name: "Oliverrilli", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false } },
+        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12pm", early: false } },
         { name: "Oliverrilli fresh pasta", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "12pm", early: true } },
         { name: "Wright Brothers" },
         { name: "Harvey & Brockless" },
+        { name: "Belazu" },
+        { name: "Woods" },
+        { name: "Select Meat" },
       ],
       extra: [],
       orders: [
         { supplier: "Millers", time: "12:00", early: true, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
-        { supplier: "Oliverrilli", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
+        { supplier: "Oliverrilli", time: "12pm", early: false, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
       ],
       closed: ["Cobble Lane (no despatch – TBC)", "Kelmscott"],
     },
@@ -115,6 +120,9 @@ const SCHEDULE = {
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
         "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat",
       ],
     },
     {
@@ -136,6 +144,9 @@ const SCHEDULE = {
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
         "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat",
       ],
     },
     {
@@ -157,6 +168,9 @@ const SCHEDULE = {
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
         "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat",
       ],
     },
     {
@@ -179,6 +193,9 @@ const SCHEDULE = {
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
         "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat",
       ],
     },
     {
@@ -193,15 +210,17 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP", order: { slug: "wed-23-dec", label: "Wed 23 Dec", time: "4pm", early: true } },
         { name: "Millers", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12:00", early: true } },
-        { name: "Oliverrilli", order: { slug: "tue-29-dec", label: "Tue 29 Dec", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
+        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "tue-29-dec", label: "Tue 29 Dec", time: "2pm", early: false } },
         { name: "Wright Brothers" },
         { name: "Harvey & Brockless" },
+        { name: "Woods" },
+        { name: "Select Meat" },
       ],
       extra: ["Cobble Lane – despatch (arrives next day) – TBC"],
       orders: [
-        { supplier: "Oliverrilli", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
+        { supplier: "Oliverrilli", time: "2pm", early: false, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
       ],
-      closed: [],
+      closed: ["Belazu (no delivery – office open)"],
     },
     {
       slug: "wed-30-dec",
@@ -213,18 +232,21 @@ const SCHEDULE = {
       tag: "",
       kind: "normal",
       deliveries: [
-        { name: "TMP" },
+        { name: "TMP (normal – confirm with Jack)", order: { slug: "mon-28-dec", label: "Mon 28 Dec", time: "", early: true } },
         { name: "Millers" },
-        { name: "Oliverrilli", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
+        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "2pm", early: false } },
         { name: "Oliverrilli fresh pasta", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "12pm", early: true } },
         { name: "Wright Brothers" },
         { name: "Harvey & Brockless" },
+        { name: "Belazu", order: { slug: "mon-21-dec", label: "Mon 21 Dec", time: "12pm", early: true } },
+        { name: "Woods" },
+        { name: "Select Meat" },
       ],
       extra: ["Cobble Lane – emergencies only despatch (arrives next day) – TBC"],
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
         { supplier: "TMP", time: "4pm", early: true, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
-        { supplier: "Oliverrilli", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "wed-30-dec", label: "Wed 30 Dec" }] },
+        { supplier: "Oliverrilli", time: "2pm", early: false, covers: [{ slug: "wed-30-dec", label: "Wed 30 Dec" }] },
       ],
       closed: [],
     },
@@ -238,16 +260,19 @@ const SCHEDULE = {
       tag: "",
       kind: "normal",
       deliveries: [
-        { name: "TMP" },
+        { name: "TMP (normal – confirm with Jack)", order: { slug: "tue-29-dec", label: "Tue 29 Dec", time: "", early: true } },
         { name: "Millers" },
-        { name: "Oliverrilli", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false } },
+        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "12pm", early: false } },
         { name: "Wright Brothers" },
         { name: "Harvey & Brockless" },
+        { name: "Belazu", order: { slug: "mon-21-dec", label: "Mon 21 Dec", time: "12pm", early: true } },
+        { name: "Woods" },
+        { name: "Select Meat" },
       ],
       extra: [],
       orders: [
         { supplier: "Millers", time: "", early: true, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
-        { supplier: "Oliverrilli", time: "12pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "thu-31-dec", label: "Thu 31 Dec" }] },
+        { supplier: "Oliverrilli", time: "12pm", early: false, covers: [{ slug: "thu-31-dec", label: "Thu 31 Dec" }] },
       ],
       closed: ["Cobble Lane (no despatch – TBC)", "Kelmscott"],
     },
@@ -270,6 +295,9 @@ const SCHEDULE = {
         "Wright Brothers",
         "Cobble Lane (no despatch – TBC)",
         "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat",
       ],
     },
     {
@@ -284,15 +312,16 @@ const SCHEDULE = {
       deliveries: [
         { name: "TMP", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "4pm", early: true } },
         { name: "Millers", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "", early: true } },
-        { name: "Oliverrilli", order: { slug: "sat-2-jan", label: "Sat 2 Jan", time: "8am (TBC – to be confirmed by Oliverrilli)", early: false } },
+        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "sat-2-jan", label: "Sat 2 Jan", time: "8am", early: false } },
         { name: "Wright Brothers" },
         { name: "Harvey & Brockless" },
+        { name: "Select Meat" },
       ],
       extra: [],
       orders: [
-        { supplier: "Oliverrilli", time: "8am (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
+        { supplier: "Oliverrilli", time: "8am", early: false, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
       ],
-      closed: ["Cobble Lane (no despatch – TBC)"],
+      closed: ["Cobble Lane (no despatch – TBC)", "Belazu"],
     },
     {
       slug: "sun-3-jan",
@@ -306,7 +335,7 @@ const SCHEDULE = {
       deliveries: [],
       extra: [],
       orders: [],
-      closed: ["TMP", "Millers", "Wright Brothers", "Cobble Lane (no despatch – TBC)", "Harvey & Brockless"],
+      closed: ["TMP", "Millers", "Wright Brothers", "Cobble Lane (no despatch – TBC)", "Harvey & Brockless", "Belazu", "Select Meat"],
     },
     {
       slug: "mon-4-jan",
@@ -318,17 +347,19 @@ const SCHEDULE = {
       tag: "",
       kind: "normal",
       deliveries: [
-        { name: "TMP" },
+        { name: "TMP", order: { slug: "sun-3-jan", label: "Sun 3 Jan", time: "", early: true } },
         { name: "Millers", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "", early: true } },
-        { name: "Oliverrilli", order: { slug: "mon-4-jan", label: "Mon 4 Jan", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false } },
+        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "mon-4-jan", label: "Mon 4 Jan", time: "2pm", early: false } },
         { name: "Wright Brothers" },
         { name: "Harvey & Brockless" },
         { name: "Kelmscott" },
+        { name: "Belazu", order: { slug: "wed-23-dec", label: "Wed 23 Dec", time: "12pm", early: true } },
+        { name: "Woods" },
       ],
       extra: ["Cobble Lane – normal despatch resumes (arrives next day) – TBC"],
       orders: [
         { supplier: "Oliverrilli fresh pasta", time: "12pm", early: true, covers: [{ label: "Wed 6 Jan" }] },
-        { supplier: "Oliverrilli", time: "2pm (TBC – to be confirmed by Oliverrilli)", early: false, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
+        { supplier: "Oliverrilli", time: "2pm", early: false, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
       ],
       closed: [],
     },
@@ -367,7 +398,9 @@ const SCHEDULE = {
         ]
       },
       notes: [
-        "Order cut-offs: Mon 21 Dec by 4pm (for Thu 24 Dec); Wed 23 Dec by 4pm (for Mon 28 & Tue 29 Dec); Wed 30 Dec by 4pm (for Sat 2 Jan). Other days normal."
+        "Order cut-offs: Mon 21 Dec by 4pm (for Thu 24 Dec); Wed 23 Dec by 4pm (for Mon 28 & Tue 29 Dec); Wed 30 Dec by 4pm (for Sat 2 Jan).",
+        "No deliveries Fri 25 – Sun 27 Dec, Fri 1 Jan or Sun 3 Jan.",
+        "Wed 30 & Thu 31 Dec run as normal (ordered Mon 28 & Tue 29), but shaded on the TMP sheet, so confirm with Jack. Mon 4 Jan normal, ordered Sun 3 Jan."
       ]
     },
     {
@@ -396,7 +429,8 @@ const SCHEDULE = {
       notes: [
         "Contacts: Paul and Sophie.",
         "Standing orders: contact Millers to amend.",
-        "Office closed bank holidays and weekends; deliveries still run Mon 28 Dec and Sat 2 Jan."
+        "Office closed bank holidays and weekends; deliveries still run Mon 28 Dec and Sat 2 Jan.",
+        "Christmas office hours: 21–23 Dec 8am–4:30pm; 24 Dec 8am–12pm; 29 & 30 Dec 8:30am–3pm; 31 Dec 8:30am–3:30pm; closed 25–28 Dec and 1–3 Jan; back to 8am–4:30pm on 4 Jan. Get orders in before the office closes."
       ]
     },
     {
@@ -436,7 +470,8 @@ const SCHEDULE = {
       },
       notes: [
         "Delivered via TMP – arrives on TMP's van; Oliverrilli cut-offs below are to make TMP's run.",
-        "General cut-off times: 24 Dec by 12pm; 29 & 30 Dec by 2pm; 31 Dec by 12pm; 2 Jan by 8am; 4 Jan by 2pm. TBC – order days still being confirmed with Oliverrilli, so check before relying on these.",
+        "Christmas dates are the days Oliverrilli sends stock to TMP, not delivery days to us. Order by: 24 Dec 12pm; 29 & 30 Dec 2pm; 31 Dec 12pm; 2 Jan 8am; 4 Jan 2pm, all on the same day as dispatch. Ordering the day before is preferred. It then arrives on TMP's next delivery.",
+        "Delivery to us follows TMP's cut-offs: for the farm on Thu 24 Dec, order by Mon 21 Dec. An order placed before 12pm on Thu 24 Dec arrives Wed 30 Dec.",
         "Fresh pasta order cut-offs: Tue 22 Dec by 12pm (for 24 Dec & 30 Dec); Mon 4 Jan by 12pm (for 6 Jan)."
       ]
     },
@@ -562,7 +597,7 @@ const SCHEDULE = {
       notes: [
         "Discrepancies and credits go to customer service; Stefano is the account rep.",
         "Account rep on annual leave 16 Dec to 4 Jan: email customer service or Steve B and cc the rep. Call Steve B on 07741 900108.",
-        "Christmas schedule not yet received."
+        "Christmas: closed Fri 25 to Mon 28 Dec and Fri 1 Jan; deliveries as normal on all other days. Fresh and prepped produce may be limited around market closures, so order ahead where possible."
       ]
     },
     {
@@ -621,7 +656,7 @@ const SCHEDULE = {
       notes: [
         "Orders to orders@; Jack is the main contact; info@ for general enquiries.",
         "Credits: email credits@selectmeat.co.uk.",
-        "Christmas schedule not yet received."
+        "Christmas: closed Fri 25 to Mon 28 Dec (bank holiday), Fri 1 Jan and Sun 3 Jan; open as usual Thu 24, Tue 29, Wed 30 and Thu 31 Dec and Sat 2 Jan. Usual order cut-offs apply."
       ]
     },
     {
@@ -660,7 +695,8 @@ const SCHEDULE = {
       },
       notes: [
         "Ollie is on WhatsApp Business, 08:00 to 17:00.",
-        "Christmas schedule not yet received."
+        "Delivered by courier, 5 working days' lead time. Christmas: closed weekends, Fri 25 Dec, Mon 28 Dec and Fri 1 Jan; no deliveries Tue 29 Dec.",
+        "Order by 12pm Thu 17 Dec for delivery before Christmas, 12pm Mon 21 Dec for Wed 30 or Thu 31 Dec, and 12pm Wed 23 Dec for 4 Jan onwards. Between Christmas and New Year, contact them before 1pm."
       ]
     },
     {

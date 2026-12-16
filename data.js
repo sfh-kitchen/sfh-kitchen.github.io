@@ -2,431 +2,895 @@
    Day sections follow the approved phone cards: deliveries, Cobble Lane
    despatch lines, order cut-offs, and the closed lists from those cards. */
 const SCHEDULE = {
-  title: "Soho Farmhouse – Christmas & New Year Supplier Schedule 2026/27",
-  updated: "Last updated: 16 December 2026",
-  footer: "Source: Soho Farmhouse supplier notices, updated 13 Dec 2026",
-  days: [
+  "title": "Soho Farmhouse – Christmas & New Year Supplier Schedule 2026/27",
+  "updated": "Last updated: 16 December 2026",
+  "footer": "Source: Soho Farmhouse supplier notices, updated 13 Dec 2026",
+  "days": [
     {
-      slug: "mon-21-dec",
-      label: "Mon 21 Dec",
-      weekday: "Mon",
-      date: "21",
-      month: "Dec",
-      iso: "2026-12-21",
-      tag: "",
-      kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }, { name: "Kelmscott" }, { name: "Belazu" }, { name: "Woods" }],
-      extra: [],
-      orders: [
-        { supplier: "TMP", time: "4pm", early: true, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
-        { supplier: "Belazu", time: "12pm", early: true, covers: [{ slug: "wed-30-dec", label: "Wed 30 Dec" }, { slug: "thu-31-dec", label: "Thu 31 Dec" }] },
-      ],
-      closed: [],
-    },
-    {
-      slug: "tue-22-dec",
-      label: "Tue 22 Dec",
-      weekday: "Tue",
-      date: "22",
-      month: "Dec",
-      iso: "2026-12-22",
-      tag: "",
-      kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }, { name: "Belazu" }, { name: "Woods" }],
-      extra: ["Cobble Lane – last despatch before Christmas (arrives next day) – TBC"],
-      orders: [
-        { supplier: "Millers", time: "", early: true, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
+      "slug": "mon-21-dec",
+      "label": "Mon 21 Dec",
+      "weekday": "Mon",
+      "date": "21",
+      "month": "Dec",
+      "iso": "2026-12-21",
+      "tag": "",
+      "kind": "normal",
+      "deliveries": [
         {
-          supplier: "Oliverrilli fresh pasta",
-          time: "12pm",
-          early: true,
-          covers: [
-            { slug: "thu-24-dec", label: "Thu 24 Dec" },
-            { slug: "wed-30-dec", label: "Wed 30 Dec" },
-          ],
+          "name": "TMP"
         },
-      ],
-      closed: [],
-    },
-    {
-      slug: "wed-23-dec",
-      label: "Wed 23 Dec",
-      weekday: "Wed",
-      date: "23",
-      month: "Dec",
-      iso: "2026-12-23",
-      tag: "",
-      kind: "normal",
-      deliveries: [{ name: "TMP" }, { name: "Millers" }, { name: "Wright Brothers" }, { name: "Harvey & Brockless" }, { name: "Belazu" }, { name: "Woods" }],
-      extra: [],
-      orders: [
-        { supplier: "Millers", time: "", early: true, covers: [{ slug: "mon-28-dec", label: "Mon 28 Dec" }] },
         {
-          supplier: "TMP",
-          time: "4pm",
-          early: true,
-          covers: [
-            { slug: "mon-28-dec", label: "Mon 28 Dec" },
-            { slug: "tue-29-dec", label: "Tue 29 Dec" },
-          ],
+          "name": "Millers"
         },
-        { supplier: "Belazu", time: "12pm", early: true, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
-      ],
-      closed: ["Cobble Lane (no despatch – TBC)"],
-    },
-    {
-      slug: "thu-24-dec",
-      label: "Thu 24 Dec",
-      weekday: "Thu",
-      date: "24",
-      month: "Dec",
-      iso: "2026-12-24",
-      tag: "",
-      kind: "normal",
-      deliveries: [
-        { name: "TMP", order: { slug: "mon-21-dec", label: "Mon 21 Dec", time: "4pm", early: true } },
-        { name: "Millers", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "", early: true } },
-        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12pm", early: false } },
-        { name: "Oliverrilli fresh pasta", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "12pm", early: true } },
-        { name: "Wright Brothers" },
-        { name: "Harvey & Brockless" },
-        { name: "Belazu" },
-        { name: "Woods" },
-        { name: "Select Meat" },
-      ],
-      extra: [],
-      orders: [
-        { supplier: "Millers", time: "12:00", early: true, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
-        { supplier: "Oliverrilli", time: "12pm", early: false, covers: [{ slug: "thu-24-dec", label: "Thu 24 Dec" }] },
-      ],
-      closed: ["Cobble Lane (no despatch – TBC)", "Kelmscott"],
-    },
-    {
-      slug: "fri-25-dec",
-      label: "Fri 25 Dec",
-      weekday: "Fri",
-      date: "25",
-      month: "Dec",
-      iso: "2026-12-25",
-      tag: "Christmas Day",
-      kind: "festive",
-      deliveries: [],
-      extra: [],
-      orders: [],
-      closed: [
-        "TMP",
-        "Millers",
-        "Oliverrilli (general & fresh pasta)",
-        "Wright Brothers",
-        "Cobble Lane (no despatch – TBC)",
-        "Harvey & Brockless",
-        "Belazu",
-        "Woods",
-        "Select Meat",
-      ],
-    },
-    {
-      slug: "sat-26-dec",
-      label: "Sat 26 Dec",
-      weekday: "Sat",
-      date: "26",
-      month: "Dec",
-      iso: "2026-12-26",
-      tag: "Boxing Day",
-      kind: "festive",
-      deliveries: [],
-      extra: [],
-      orders: [],
-      closed: [
-        "TMP",
-        "Millers",
-        "Oliverrilli (general & fresh pasta)",
-        "Wright Brothers",
-        "Cobble Lane (no despatch – TBC)",
-        "Harvey & Brockless",
-        "Belazu",
-        "Woods",
-        "Select Meat",
-      ],
-    },
-    {
-      slug: "sun-27-dec",
-      label: "Sun 27 Dec",
-      weekday: "Sun",
-      date: "27",
-      month: "Dec",
-      iso: "2026-12-27",
-      tag: "",
-      kind: "nodel",
-      deliveries: [],
-      extra: [],
-      orders: [],
-      closed: [
-        "TMP",
-        "Millers",
-        "Oliverrilli (general & fresh pasta)",
-        "Wright Brothers",
-        "Cobble Lane (no despatch – TBC)",
-        "Harvey & Brockless",
-        "Belazu",
-        "Woods",
-        "Select Meat",
-      ],
-    },
-    {
-      slug: "mon-28-dec",
-      label: "Mon 28 Dec",
-      weekday: "Mon",
-      date: "28",
-      month: "Dec",
-      iso: "2026-12-28",
-      tag: "Bank holiday",
-      kind: "bh",
-      deliveries: [
-        { name: "TMP", order: { slug: "wed-23-dec", label: "Wed 23 Dec", time: "4pm", early: true } },
-        { name: "Millers", order: { slug: "wed-23-dec", label: "Wed 23 Dec", time: "", early: true } },
-      ],
-      extra: [],
-      orders: [],
-      closed: [
-        "Oliverrilli (general & fresh pasta)",
-        "Wright Brothers",
-        "Cobble Lane (no despatch – TBC)",
-        "Harvey & Brockless",
-        "Belazu",
-        "Woods",
-        "Select Meat",
-      ],
-    },
-    {
-      slug: "tue-29-dec",
-      label: "Tue 29 Dec",
-      weekday: "Tue",
-      date: "29",
-      month: "Dec",
-      iso: "2026-12-29",
-      tag: "",
-      kind: "normal",
-      deliveries: [
-        { name: "TMP", order: { slug: "wed-23-dec", label: "Wed 23 Dec", time: "4pm", early: true } },
-        { name: "Millers", order: { slug: "thu-24-dec", label: "Thu 24 Dec", time: "12:00", early: true } },
-        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "tue-29-dec", label: "Tue 29 Dec", time: "2pm", early: false } },
-        { name: "Wright Brothers" },
-        { name: "Harvey & Brockless" },
-        { name: "Woods" },
-        { name: "Select Meat" },
-      ],
-      extra: ["Cobble Lane – despatch (arrives next day) – TBC"],
-      orders: [
-        { supplier: "Oliverrilli", time: "2pm", early: false, covers: [{ slug: "tue-29-dec", label: "Tue 29 Dec" }] },
-      ],
-      closed: ["Belazu (no delivery – office open)"],
-    },
-    {
-      slug: "wed-30-dec",
-      label: "Wed 30 Dec",
-      weekday: "Wed",
-      date: "30",
-      month: "Dec",
-      iso: "2026-12-30",
-      tag: "",
-      kind: "normal",
-      deliveries: [
-        { name: "TMP (normal – confirm with Jack)", order: { slug: "mon-28-dec", label: "Mon 28 Dec", time: "", early: true } },
-        { name: "Millers" },
-        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "2pm", early: false } },
-        { name: "Oliverrilli fresh pasta", order: { slug: "tue-22-dec", label: "Tue 22 Dec", time: "12pm", early: true } },
-        { name: "Wright Brothers" },
-        { name: "Harvey & Brockless" },
-        { name: "Belazu", order: { slug: "mon-21-dec", label: "Mon 21 Dec", time: "12pm", early: true } },
-        { name: "Woods" },
-        { name: "Select Meat" },
-      ],
-      extra: ["Cobble Lane – emergencies only despatch (arrives next day) – TBC"],
-      orders: [
-        { supplier: "Millers", time: "", early: true, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
-        { supplier: "TMP", time: "4pm", early: true, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
-        { supplier: "Oliverrilli", time: "2pm", early: false, covers: [{ slug: "wed-30-dec", label: "Wed 30 Dec" }] },
-      ],
-      closed: [],
-    },
-    {
-      slug: "thu-31-dec",
-      label: "Thu 31 Dec",
-      weekday: "Thu",
-      date: "31",
-      month: "Dec",
-      iso: "2026-12-31",
-      tag: "",
-      kind: "normal",
-      deliveries: [
-        { name: "TMP (normal – confirm with Jack)", order: { slug: "tue-29-dec", label: "Tue 29 Dec", time: "", early: true } },
-        { name: "Millers" },
-        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "12pm", early: false } },
-        { name: "Wright Brothers" },
-        { name: "Harvey & Brockless" },
-        { name: "Belazu", order: { slug: "mon-21-dec", label: "Mon 21 Dec", time: "12pm", early: true } },
-        { name: "Woods" },
-        { name: "Select Meat" },
-      ],
-      extra: [],
-      orders: [
-        { supplier: "Millers", time: "", early: true, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
-        { supplier: "Oliverrilli", time: "12pm", early: false, covers: [{ slug: "thu-31-dec", label: "Thu 31 Dec" }] },
-      ],
-      closed: ["Cobble Lane (no despatch – TBC)", "Kelmscott"],
-    },
-    {
-      slug: "fri-1-jan",
-      label: "Fri 1 Jan",
-      weekday: "Fri",
-      date: "1",
-      month: "Jan",
-      iso: "2027-01-01",
-      tag: "New Year's Day",
-      kind: "festive",
-      deliveries: [],
-      extra: [],
-      orders: [],
-      closed: [
-        "TMP",
-        "Millers",
-        "Oliverrilli (general & fresh pasta)",
-        "Wright Brothers",
-        "Cobble Lane (no despatch – TBC)",
-        "Harvey & Brockless",
-        "Belazu",
-        "Woods",
-        "Select Meat",
-      ],
-    },
-    {
-      slug: "sat-2-jan",
-      label: "Sat 2 Jan",
-      weekday: "Sat",
-      date: "2",
-      month: "Jan",
-      iso: "2027-01-02",
-      tag: "",
-      kind: "normal",
-      deliveries: [
-        { name: "TMP", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "4pm", early: true } },
-        { name: "Millers", order: { slug: "wed-30-dec", label: "Wed 30 Dec", time: "", early: true } },
-        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "sat-2-jan", label: "Sat 2 Jan", time: "8am", early: false } },
-        { name: "Wright Brothers" },
-        { name: "Harvey & Brockless" },
-        { name: "Select Meat" },
-      ],
-      extra: [],
-      orders: [
-        { supplier: "Oliverrilli", time: "8am", early: false, covers: [{ slug: "sat-2-jan", label: "Sat 2 Jan" }] },
-      ],
-      closed: ["Cobble Lane (no despatch – TBC)", "Belazu"],
-    },
-    {
-      slug: "sun-3-jan",
-      label: "Sun 3 Jan",
-      weekday: "Sun",
-      date: "3",
-      month: "Jan",
-      iso: "2027-01-03",
-      tag: "",
-      kind: "nodel",
-      deliveries: [],
-      extra: [],
-      orders: [],
-      closed: ["TMP", "Millers", "Wright Brothers", "Cobble Lane (no despatch – TBC)", "Harvey & Brockless", "Belazu", "Select Meat"],
-    },
-    {
-      slug: "mon-4-jan",
-      label: "Mon 4 Jan",
-      weekday: "Mon",
-      date: "4",
-      month: "Jan",
-      iso: "2027-01-04",
-      tag: "",
-      kind: "normal",
-      deliveries: [
-        { name: "TMP", order: { slug: "sun-3-jan", label: "Sun 3 Jan", time: "", early: true } },
-        { name: "Millers", order: { slug: "thu-31-dec", label: "Thu 31 Dec", time: "", early: true } },
-        { name: "Oliverrilli (sent to TMP same day – arrives on TMP's next delivery)", order: { slug: "mon-4-jan", label: "Mon 4 Jan", time: "2pm", early: false } },
-        { name: "Wright Brothers" },
-        { name: "Harvey & Brockless" },
-        { name: "Kelmscott" },
-        { name: "Belazu", order: { slug: "wed-23-dec", label: "Wed 23 Dec", time: "12pm", early: true } },
-        { name: "Woods" },
-      ],
-      extra: ["Cobble Lane – normal despatch resumes (arrives next day) – TBC"],
-      orders: [
-        { supplier: "Oliverrilli fresh pasta", time: "12pm", early: true, covers: [{ label: "Wed 6 Jan" }] },
-        { supplier: "Oliverrilli", time: "2pm", early: false, covers: [{ slug: "mon-4-jan", label: "Mon 4 Jan" }] },
-      ],
-      closed: [],
-    },
-  ],
-  // Contacts are grouped per person. A phone with whatsapp: true gets a WhatsApp button as well as a call button.
-  contacts: [
-    {
-      names: [
-        "TMP (The Menu Partners)"
-      ],
-      who: "Jack Keating, Senior Account Manager",
-      hideWho: true,
-      people: [
         {
-          name: "Jack Keating",
-          role: "Senior Account Manager",
-          phone: {
-            text: "07768 584466",
-            tel: "+447768584466",
-            whatsapp: true
-          },
-          email: "jack.keating@the-menu.com"
+          "name": "Wright Brothers"
+        },
+        {
+          "name": "Harvey & Brockless"
+        },
+        {
+          "name": "Kelmscott"
+        },
+        {
+          "name": "Belazu"
+        },
+        {
+          "name": "Woods"
         }
       ],
-      general: {
-        phones: [
-          {
-            label: "Office",
-            text: "01869 246 164",
-            tel: "+441869246164",
-            whatsapp: false
-          }
-        ],
-        emails: [
-          "bicesterteam@the-menu.com"
-        ]
-      },
-      notes: [
-        "Order cut-offs: Mon 21 Dec by 4pm (for Thu 24 Dec); Wed 23 Dec by 4pm (for Mon 28 & Tue 29 Dec); Wed 30 Dec by 4pm (for Sat 2 Jan).",
-        "No deliveries Fri 25 – Sun 27 Dec, Fri 1 Jan or Sun 3 Jan.",
-        "Wed 30 & Thu 31 Dec run as normal (ordered Mon 28 & Tue 29), but shaded on the TMP sheet, so confirm with Jack. Mon 4 Jan normal, ordered Sun 3 Jan."
+      "extra": [],
+      "orders": [
+        {
+          "supplier": "TMP",
+          "time": "4pm",
+          "early": true,
+          "covers": [
+            {
+              "slug": "thu-24-dec",
+              "label": "Thu 24 Dec"
+            }
+          ]
+        },
+        {
+          "supplier": "Belazu",
+          "time": "12pm",
+          "early": true,
+          "covers": [
+            {
+              "slug": "wed-30-dec",
+              "label": "Wed 30 Dec"
+            },
+            {
+              "slug": "thu-31-dec",
+              "label": "Thu 31 Dec"
+            }
+          ]
+        },
+        {
+          "supplier": "Oliverrilli (general & fresh pasta)",
+          "time": "",
+          "early": true,
+          "covers": [
+            {
+              "slug": "thu-24-dec",
+              "label": "Thu 24 Dec"
+            },
+            {
+              "slug": "mon-28-dec",
+              "label": "Mon 28 Dec"
+            },
+            {
+              "slug": "tue-29-dec",
+              "label": "Tue 29 Dec"
+            }
+          ]
+        }
+      ],
+      "closed": []
+    },
+    {
+      "slug": "tue-22-dec",
+      "label": "Tue 22 Dec",
+      "weekday": "Tue",
+      "date": "22",
+      "month": "Dec",
+      "iso": "2026-12-22",
+      "tag": "",
+      "kind": "normal",
+      "deliveries": [
+        {
+          "name": "TMP"
+        },
+        {
+          "name": "Millers"
+        },
+        {
+          "name": "Wright Brothers"
+        },
+        {
+          "name": "Harvey & Brockless"
+        },
+        {
+          "name": "Belazu"
+        },
+        {
+          "name": "Woods"
+        }
+      ],
+      "extra": [
+        "Cobble Lane – last despatch before Christmas (arrives next day) – TBC"
+      ],
+      "orders": [
+        {
+          "supplier": "Millers",
+          "time": "",
+          "early": true,
+          "covers": [
+            {
+              "slug": "thu-24-dec",
+              "label": "Thu 24 Dec"
+            }
+          ]
+        }
+      ],
+      "closed": []
+    },
+    {
+      "slug": "wed-23-dec",
+      "label": "Wed 23 Dec",
+      "weekday": "Wed",
+      "date": "23",
+      "month": "Dec",
+      "iso": "2026-12-23",
+      "tag": "",
+      "kind": "normal",
+      "deliveries": [
+        {
+          "name": "TMP"
+        },
+        {
+          "name": "Millers"
+        },
+        {
+          "name": "Wright Brothers"
+        },
+        {
+          "name": "Harvey & Brockless"
+        },
+        {
+          "name": "Belazu"
+        },
+        {
+          "name": "Woods"
+        }
+      ],
+      "extra": [],
+      "orders": [
+        {
+          "supplier": "Millers",
+          "time": "",
+          "early": true,
+          "covers": [
+            {
+              "slug": "mon-28-dec",
+              "label": "Mon 28 Dec"
+            }
+          ]
+        },
+        {
+          "supplier": "TMP",
+          "time": "4pm",
+          "early": true,
+          "covers": [
+            {
+              "slug": "mon-28-dec",
+              "label": "Mon 28 Dec"
+            },
+            {
+              "slug": "tue-29-dec",
+              "label": "Tue 29 Dec"
+            }
+          ]
+        },
+        {
+          "supplier": "Belazu",
+          "time": "12pm",
+          "early": true,
+          "covers": [
+            {
+              "slug": "mon-4-jan",
+              "label": "Mon 4 Jan"
+            }
+          ]
+        }
+      ],
+      "closed": [
+        "Cobble Lane (no despatch – TBC)"
       ]
     },
     {
-      names: [
-        "Millers · bakery"
-      ],
-      who: "Millers Bespoke Bakery Ltd",
-      people: [
+      "slug": "thu-24-dec",
+      "label": "Thu 24 Dec",
+      "weekday": "Thu",
+      "date": "24",
+      "month": "Dec",
+      "iso": "2026-12-24",
+      "tag": "",
+      "kind": "normal",
+      "deliveries": [
         {
-          name: "Paul Bitmead",
-          role: "",
-          phone: {
-            text: "020 7720 1234",
-            tel: "+442077201234",
-            whatsapp: false
-          },
-          email: "paul@millersbakery.co.uk"
+          "name": "TMP",
+          "order": {
+            "slug": "mon-21-dec",
+            "label": "Mon 21 Dec",
+            "time": "4pm",
+            "early": true
+          }
+        },
+        {
+          "name": "Millers",
+          "order": {
+            "slug": "tue-22-dec",
+            "label": "Tue 22 Dec",
+            "time": "",
+            "early": true
+          }
+        },
+        {
+          "name": "Wright Brothers"
+        },
+        {
+          "name": "Harvey & Brockless"
+        },
+        {
+          "name": "Belazu"
+        },
+        {
+          "name": "Woods"
+        },
+        {
+          "name": "Select Meat"
+        },
+        {
+          "name": "Oliverrilli (via TMP)",
+          "order": {
+            "slug": "mon-21-dec",
+            "label": "Mon 21 Dec",
+            "time": "",
+            "early": true
+          }
         }
       ],
-      general: {
-        phones: [],
-        emails: [
+      "extra": [],
+      "orders": [
+        {
+          "supplier": "Millers",
+          "time": "12:00",
+          "early": true,
+          "covers": [
+            {
+              "slug": "tue-29-dec",
+              "label": "Tue 29 Dec"
+            }
+          ]
+        },
+        {
+          "supplier": "Oliverrilli",
+          "time": "12pm",
+          "early": true,
+          "covers": [
+            {
+              "slug": "wed-30-dec",
+              "label": "Wed 30 Dec"
+            },
+            {
+              "slug": "thu-31-dec",
+              "label": "Thu 31 Dec"
+            }
+          ]
+        }
+      ],
+      "closed": [
+        "Cobble Lane (no despatch – TBC)",
+        "Kelmscott"
+      ]
+    },
+    {
+      "slug": "fri-25-dec",
+      "label": "Fri 25 Dec",
+      "weekday": "Fri",
+      "date": "25",
+      "month": "Dec",
+      "iso": "2026-12-25",
+      "tag": "Christmas Day",
+      "kind": "festive",
+      "deliveries": [],
+      "extra": [],
+      "orders": [],
+      "closed": [
+        "TMP",
+        "Millers",
+        "Wright Brothers",
+        "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat",
+        "Oliverrilli"
+      ]
+    },
+    {
+      "slug": "sat-26-dec",
+      "label": "Sat 26 Dec",
+      "weekday": "Sat",
+      "date": "26",
+      "month": "Dec",
+      "iso": "2026-12-26",
+      "tag": "Boxing Day",
+      "kind": "festive",
+      "deliveries": [],
+      "extra": [],
+      "orders": [],
+      "closed": [
+        "TMP",
+        "Millers",
+        "Wright Brothers",
+        "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat",
+        "Oliverrilli"
+      ]
+    },
+    {
+      "slug": "sun-27-dec",
+      "label": "Sun 27 Dec",
+      "weekday": "Sun",
+      "date": "27",
+      "month": "Dec",
+      "iso": "2026-12-27",
+      "tag": "",
+      "kind": "nodel",
+      "deliveries": [],
+      "extra": [],
+      "orders": [],
+      "closed": [
+        "TMP",
+        "Millers",
+        "Wright Brothers",
+        "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat",
+        "Oliverrilli"
+      ]
+    },
+    {
+      "slug": "mon-28-dec",
+      "label": "Mon 28 Dec",
+      "weekday": "Mon",
+      "date": "28",
+      "month": "Dec",
+      "iso": "2026-12-28",
+      "tag": "Bank holiday",
+      "kind": "bh",
+      "deliveries": [
+        {
+          "name": "TMP",
+          "order": {
+            "slug": "wed-23-dec",
+            "label": "Wed 23 Dec",
+            "time": "4pm",
+            "early": true
+          }
+        },
+        {
+          "name": "Millers",
+          "order": {
+            "slug": "wed-23-dec",
+            "label": "Wed 23 Dec",
+            "time": "",
+            "early": true
+          }
+        },
+        {
+          "name": "Oliverrilli (via TMP)",
+          "order": {
+            "slug": "mon-21-dec",
+            "label": "Mon 21 Dec",
+            "time": "",
+            "early": true
+          }
+        }
+      ],
+      "extra": [],
+      "orders": [],
+      "closed": [
+        "Wright Brothers",
+        "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat"
+      ]
+    },
+    {
+      "slug": "tue-29-dec",
+      "label": "Tue 29 Dec",
+      "weekday": "Tue",
+      "date": "29",
+      "month": "Dec",
+      "iso": "2026-12-29",
+      "tag": "",
+      "kind": "normal",
+      "deliveries": [
+        {
+          "name": "TMP",
+          "order": {
+            "slug": "wed-23-dec",
+            "label": "Wed 23 Dec",
+            "time": "4pm",
+            "early": true
+          }
+        },
+        {
+          "name": "Millers",
+          "order": {
+            "slug": "thu-24-dec",
+            "label": "Thu 24 Dec",
+            "time": "12:00",
+            "early": true
+          }
+        },
+        {
+          "name": "Wright Brothers"
+        },
+        {
+          "name": "Harvey & Brockless"
+        },
+        {
+          "name": "Woods"
+        },
+        {
+          "name": "Select Meat"
+        },
+        {
+          "name": "Oliverrilli (via TMP)",
+          "order": {
+            "slug": "mon-21-dec",
+            "label": "Mon 21 Dec",
+            "time": "",
+            "early": true
+          }
+        }
+      ],
+      "extra": [
+        "Cobble Lane – despatch (arrives next day) – TBC"
+      ],
+      "orders": [
+        {
+          "supplier": "Oliverrilli",
+          "time": "2pm",
+          "early": true,
+          "covers": [
+            {
+              "slug": "sat-2-jan",
+              "label": "Sat 2 Jan"
+            }
+          ]
+        }
+      ],
+      "closed": [
+        "Belazu (no delivery – office open)"
+      ]
+    },
+    {
+      "slug": "wed-30-dec",
+      "label": "Wed 30 Dec",
+      "weekday": "Wed",
+      "date": "30",
+      "month": "Dec",
+      "iso": "2026-12-30",
+      "tag": "",
+      "kind": "normal",
+      "deliveries": [
+        {
+          "name": "TMP",
+          "order": {
+            "slug": "mon-28-dec",
+            "label": "Mon 28 Dec",
+            "time": "",
+            "early": true
+          }
+        },
+        {
+          "name": "Millers"
+        },
+        {
+          "name": "Wright Brothers"
+        },
+        {
+          "name": "Harvey & Brockless"
+        },
+        {
+          "name": "Belazu",
+          "order": {
+            "slug": "mon-21-dec",
+            "label": "Mon 21 Dec",
+            "time": "12pm",
+            "early": true
+          }
+        },
+        {
+          "name": "Woods"
+        },
+        {
+          "name": "Select Meat"
+        },
+        {
+          "name": "Oliverrilli (via TMP)",
+          "order": {
+            "slug": "thu-24-dec",
+            "label": "Thu 24 Dec",
+            "time": "12pm",
+            "early": true
+          }
+        }
+      ],
+      "extra": [
+        "Cobble Lane – emergencies only despatch (arrives next day) – TBC"
+      ],
+      "orders": [
+        {
+          "supplier": "Millers",
+          "time": "",
+          "early": true,
+          "covers": [
+            {
+              "slug": "sat-2-jan",
+              "label": "Sat 2 Jan"
+            }
+          ]
+        },
+        {
+          "supplier": "TMP",
+          "time": "4pm",
+          "early": true,
+          "covers": [
+            {
+              "slug": "sat-2-jan",
+              "label": "Sat 2 Jan"
+            }
+          ]
+        }
+      ],
+      "closed": []
+    },
+    {
+      "slug": "thu-31-dec",
+      "label": "Thu 31 Dec",
+      "weekday": "Thu",
+      "date": "31",
+      "month": "Dec",
+      "iso": "2026-12-31",
+      "tag": "",
+      "kind": "normal",
+      "deliveries": [
+        {
+          "name": "TMP",
+          "order": {
+            "slug": "tue-29-dec",
+            "label": "Tue 29 Dec",
+            "time": "",
+            "early": true
+          }
+        },
+        {
+          "name": "Millers"
+        },
+        {
+          "name": "Wright Brothers"
+        },
+        {
+          "name": "Harvey & Brockless"
+        },
+        {
+          "name": "Belazu",
+          "order": {
+            "slug": "mon-21-dec",
+            "label": "Mon 21 Dec",
+            "time": "12pm",
+            "early": true
+          }
+        },
+        {
+          "name": "Woods"
+        },
+        {
+          "name": "Select Meat"
+        },
+        {
+          "name": "Oliverrilli (via TMP)",
+          "order": {
+            "slug": "thu-24-dec",
+            "label": "Thu 24 Dec",
+            "time": "12pm",
+            "early": true
+          }
+        }
+      ],
+      "extra": [],
+      "orders": [
+        {
+          "supplier": "Millers",
+          "time": "",
+          "early": true,
+          "covers": [
+            {
+              "slug": "mon-4-jan",
+              "label": "Mon 4 Jan"
+            }
+          ]
+        },
+        {
+          "supplier": "Oliverrilli",
+          "time": "12pm",
+          "early": true,
+          "covers": [
+            {
+              "slug": "mon-4-jan",
+              "label": "Mon 4 Jan"
+            }
+          ]
+        }
+      ],
+      "closed": [
+        "Cobble Lane (no despatch – TBC)",
+        "Kelmscott"
+      ]
+    },
+    {
+      "slug": "fri-1-jan",
+      "label": "Fri 1 Jan",
+      "weekday": "Fri",
+      "date": "1",
+      "month": "Jan",
+      "iso": "2027-01-01",
+      "tag": "New Year's Day",
+      "kind": "festive",
+      "deliveries": [],
+      "extra": [],
+      "orders": [],
+      "closed": [
+        "TMP",
+        "Millers",
+        "Wright Brothers",
+        "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
+        "Belazu",
+        "Woods",
+        "Select Meat",
+        "Oliverrilli"
+      ]
+    },
+    {
+      "slug": "sat-2-jan",
+      "label": "Sat 2 Jan",
+      "weekday": "Sat",
+      "date": "2",
+      "month": "Jan",
+      "iso": "2027-01-02",
+      "tag": "",
+      "kind": "normal",
+      "deliveries": [
+        {
+          "name": "TMP",
+          "order": {
+            "slug": "wed-30-dec",
+            "label": "Wed 30 Dec",
+            "time": "4pm",
+            "early": true
+          }
+        },
+        {
+          "name": "Millers",
+          "order": {
+            "slug": "wed-30-dec",
+            "label": "Wed 30 Dec",
+            "time": "",
+            "early": true
+          }
+        },
+        {
+          "name": "Wright Brothers"
+        },
+        {
+          "name": "Harvey & Brockless"
+        },
+        {
+          "name": "Select Meat"
+        },
+        {
+          "name": "Oliverrilli (via TMP)",
+          "order": {
+            "slug": "tue-29-dec",
+            "label": "Tue 29 Dec",
+            "time": "2pm",
+            "early": true
+          }
+        }
+      ],
+      "extra": [],
+      "orders": [],
+      "closed": [
+        "Cobble Lane (no despatch – TBC)",
+        "Belazu"
+      ]
+    },
+    {
+      "slug": "sun-3-jan",
+      "label": "Sun 3 Jan",
+      "weekday": "Sun",
+      "date": "3",
+      "month": "Jan",
+      "iso": "2027-01-03",
+      "tag": "",
+      "kind": "nodel",
+      "deliveries": [],
+      "extra": [],
+      "orders": [],
+      "closed": [
+        "TMP",
+        "Millers",
+        "Wright Brothers",
+        "Cobble Lane (no despatch – TBC)",
+        "Harvey & Brockless",
+        "Belazu",
+        "Select Meat",
+        "Oliverrilli"
+      ]
+    },
+    {
+      "slug": "mon-4-jan",
+      "label": "Mon 4 Jan",
+      "weekday": "Mon",
+      "date": "4",
+      "month": "Jan",
+      "iso": "2027-01-04",
+      "tag": "",
+      "kind": "normal",
+      "deliveries": [
+        {
+          "name": "TMP",
+          "order": {
+            "slug": "sun-3-jan",
+            "label": "Sun 3 Jan",
+            "time": "",
+            "early": true
+          }
+        },
+        {
+          "name": "Millers",
+          "order": {
+            "slug": "thu-31-dec",
+            "label": "Thu 31 Dec",
+            "time": "",
+            "early": true
+          }
+        },
+        {
+          "name": "Wright Brothers"
+        },
+        {
+          "name": "Harvey & Brockless"
+        },
+        {
+          "name": "Kelmscott"
+        },
+        {
+          "name": "Belazu",
+          "order": {
+            "slug": "wed-23-dec",
+            "label": "Wed 23 Dec",
+            "time": "12pm",
+            "early": true
+          }
+        },
+        {
+          "name": "Woods"
+        },
+        {
+          "name": "Oliverrilli (via TMP)",
+          "order": {
+            "slug": "thu-31-dec",
+            "label": "Thu 31 Dec",
+            "time": "12pm",
+            "early": true
+          }
+        }
+      ],
+      "extra": [
+        "Cobble Lane – normal despatch resumes (arrives next day) – TBC"
+      ],
+      "orders": [
+        {
+          "supplier": "Oliverrilli fresh pasta",
+          "time": "12pm",
+          "early": true,
+          "covers": [
+            {
+              "label": "Wed 6 Jan"
+            }
+          ]
+        }
+      ],
+      "closed": []
+    }
+  ],
+  "contacts": [
+    {
+      "names": [
+        "TMP (The Menu Partners)"
+      ],
+      "who": "Jack Keating, Senior Account Manager",
+      "hideWho": true,
+      "people": [
+        {
+          "name": "Jack Keating",
+          "role": "Senior Account Manager",
+          "phone": {
+            "text": "07768 584466",
+            "tel": "+447768584466",
+            "whatsapp": true
+          },
+          "email": "jack.keating@the-menu.com"
+        }
+      ],
+      "general": {
+        "phones": [
+          {
+            "label": "Office",
+            "text": "01869 246 164",
+            "tel": "+441869246164",
+            "whatsapp": false
+          }
+        ],
+        "emails": [
+          "bicesterteam@the-menu.com"
+        ]
+      },
+      "notes": [
+        "Order cut-offs: Mon 21 Dec by 4pm (for Thu 24 Dec); Wed 23 Dec by 4pm (for Mon 28 & Tue 29 Dec); Wed 30 Dec by 4pm (for Sat 2 Jan).",
+        "No deliveries Fri 25 – Sun 27 Dec, Fri 1 Jan or Sun 3 Jan.",
+        "Wed 30 & Thu 31 Dec run as normal (ordered Mon 28 & Tue 29). Mon 4 Jan normal, ordered Sun 3 Jan."
+      ]
+    },
+    {
+      "names": [
+        "Millers · bakery"
+      ],
+      "who": "Millers Bespoke Bakery Ltd",
+      "people": [
+        {
+          "name": "Paul Bitmead",
+          "role": "",
+          "phone": {
+            "text": "020 7720 1234",
+            "tel": "+442077201234",
+            "whatsapp": false
+          },
+          "email": "paul@millersbakery.co.uk"
+        }
+      ],
+      "general": {
+        "phones": [],
+        "emails": [
           "info@millersbakery.co.uk"
         ]
       },
-      notes: [
+      "notes": [
         "Contacts: Paul and Sophie.",
         "Standing orders: contact Millers to amend.",
         "Office closed bank holidays and weekends; deliveries still run Mon 28 Dec and Sat 2 Jan.",
@@ -434,112 +898,111 @@ const SCHEDULE = {
       ]
     },
     {
-      names: [
+      "names": [
         "Oliverrilli · general deliveries",
         "Oliverrilli · fresh pasta"
       ],
-      who: "Claudio Verrilli",
-      hideWho: true,
-      people: [
+      "who": "Claudio Verrilli",
+      "hideWho": true,
+      "people": [
         {
-          name: "Claudio Verrilli",
-          role: "",
-          phone: {
-            text: "07947 347854",
-            tel: "+447947347854",
-            whatsapp: true
+          "name": "Claudio Verrilli",
+          "role": "",
+          "phone": {
+            "text": "07947 347854",
+            "tel": "+447947347854",
+            "whatsapp": true
           },
-          email: "claudio@oliverrilli.com"
+          "email": "claudio@oliverrilli.com"
         },
         {
-          name: "Marta",
-          role: "Office",
-          phone: {
-            text: "020 7627 0106",
-            tel: "+442076270106",
-            whatsapp: false
+          "name": "Marta",
+          "role": "Office",
+          "phone": {
+            "text": "020 7627 0106",
+            "tel": "+442076270106",
+            "whatsapp": false
           },
-          email: null
+          "email": null
         }
       ],
-      general: {
-        phones: [],
-        emails: [
+      "general": {
+        "phones": [],
+        "emails": [
           "info@oliverrilli.com"
         ]
       },
-      notes: [
-        "Delivered via TMP – arrives on TMP's van; Oliverrilli cut-offs below are to make TMP's run.",
-        "Christmas dates are the days Oliverrilli sends stock to TMP, not delivery days to us. Order by: 24 Dec 12pm; 29 & 30 Dec 2pm; 31 Dec 12pm; 2 Jan 8am; 4 Jan 2pm, all on the same day as dispatch. Ordering the day before is preferred. It then arrives on TMP's next delivery.",
-        "Delivery to us follows TMP's cut-offs: for the farm on Thu 24 Dec, order by Mon 21 Dec. An order placed before 12pm on Thu 24 Dec arrives Wed 30 Dec.",
-        "Fresh pasta order cut-offs: Tue 22 Dec by 12pm (for 24 Dec & 30 Dec); Mon 4 Jan by 12pm (for 6 Jan)."
+      "notes": [
+        "Delivered via TMP – arrives on TMP's van, so order early enough to make TMP's run.",
+        "Christmas (safest order dates): order Mon 21 Dec for delivery Thu 24, Mon 28 and Tue 29 Dec (general & fresh pasta); Thu 24 Dec by 12pm for Wed 30 & Thu 31 Dec; Tue 29 Dec by 2pm for Sat 2 Jan; Thu 31 Dec by 12pm for Mon 4 Jan.",
+        "Fresh pasta has an 8–10 day shelf life, so order quantities with that in mind. Fresh pasta for Wed 6 Jan: order Mon 4 Jan by 12pm."
       ]
     },
     {
-      names: [
+      "names": [
         "Wright Brothers · fish"
       ],
-      who: "Alice Bulkeley (Senior Sales Account Manager) and Linda Vaca Gonzalez (Customer Service Executive), Park Royal",
-      hideWho: true,
-      location: "Park Royal",
-      people: [
+      "who": "Alice Bulkeley (Senior Sales Account Manager) and Linda Vaca Gonzalez (Customer Service Executive), Park Royal",
+      "hideWho": true,
+      "location": "Park Royal",
+      "people": [
         {
-          name: "Alice Bulkeley",
-          role: "Senior Sales Account Manager",
-          phone: null,
-          email: "alice.bulkeley@thewrightbrothers.co.uk"
+          "name": "Alice Bulkeley",
+          "role": "Senior Sales Account Manager",
+          "phone": null,
+          "email": "alice.bulkeley@thewrightbrothers.co.uk"
         },
         {
-          name: "Linda Vaca Gonzalez",
-          role: "Customer Service Executive",
-          phone: {
-            text: "07551 525010",
-            tel: "+447551525010",
-            whatsapp: true
+          "name": "Linda Vaca Gonzalez",
+          "role": "Customer Service Executive",
+          "phone": {
+            "text": "07551 525010",
+            "tel": "+447551525010",
+            "whatsapp": true
           },
-          email: "linda.vacagonzalez@thewrightbrothers.co.uk"
+          "email": "linda.vacagonzalez@thewrightbrothers.co.uk"
         }
       ],
-      general: {
-        phones: [
+      "general": {
+        "phones": [
           {
-            label: "Main line",
-            text: "0207 403 9559",
-            tel: "+442074039559",
-            whatsapp: false
+            "label": "Main line",
+            "text": "0207 403 9559",
+            "tel": "+442074039559",
+            "whatsapp": false
           }
         ],
-        emails: [
+        "emails": [
           "wholesale@thewrightbrothers.co.uk",
           "creditcontroller@thewrightbrothers.co.uk"
         ]
       },
-      notes: [
+      "notes": [
         "For credits, email creditcontroller@thewrightbrothers.co.uk.",
         "Fish limited over festive period – discuss Christmas requirements with your Account Manager ASAP",
         "Oyster orders (Christmas & New Year oyster orders notice): pre-order only for week commencing 21st Dec through to and including week commencing 4th Jan. Order deadline by close of business: French oysters Mon 14 Dec 2026; UK & Irish oysters Tue 15 Dec 2026."
       ]
     },
     {
-      names: [
+      "names": [
         "The Bread Factory · bread"
       ],
-      who: "Customer Care (no named account manager)",
-      people: [],
-      general: {
-        phones: [
+      "who": "Customer Care (no named account manager)",
+      "people": [],
+      "general": {
+        "phones": [
           {
-            label: "Customer Care",
-            text: "020 8457 2080",
-            tel: "+442084572080",
-            whatsapp: false
+            "label": "Customer Care",
+            "text": "020 8457 2080",
+            "tel": "+442084572080",
+            "whatsapp": false
           }
         ],
-        emails: [
+        "emails": [
           "customercare@breadltd.co.uk"
         ]
       },
-      notes: [
+      "notes": [
         "Ordered through the Bread Factory online portal.",
         "No festive schedule published and no closures announced; they say they deliver every day of the year, bank holidays included. TBC – confirm 25, 26 Dec and 1 Jan with Customer Care.",
         "Order 48 hours ahead. Changes by 13:00 two days before delivery (e.g. Thu 24 Dec, change by Tue 22 Dec 13:00).",
@@ -547,211 +1010,211 @@ const SCHEDULE = {
       ]
     },
     {
-      names: [
+      "names": [
         "Cobble Lane Cured · DPD Next Day"
       ],
-      who: "",
-      people: [],
-      general: {
-        phones: [],
-        emails: []
+      "who": "",
+      "people": [],
+      "general": {
+        "phones": [],
+        "emails": []
       },
-      notes: [
+      "notes": [
         "For emergencies: sent by DPD Next Day, so it arrives the day after despatch.",
         "Christmas despatch days are TBC – to be confirmed by Cobble Lane, so check before relying on them."
       ],
-      link: {
-        label: "Price list",
-        href: "https://us.list-manage.com/pi2OPXqOsTm?e=111d92d36a&c2id=1a965cdcb70a0d799b6c061c153d5e44"
+      "link": {
+        "label": "Price list",
+        "href": "https://us.list-manage.com/pi2OPXqOsTm?e=111d92d36a&c2id=1a965cdcb70a0d799b6c061c153d5e44"
       }
     },
     {
-      names: [
+      "names": [
         "Woods Foodservice"
       ],
-      who: "",
-      people: [
+      "who": "",
+      "people": [
         {
-          name: "Steve B",
-          role: "",
-          phone: {
-            text: "07741 900108",
-            tel: "+447741900108",
-            whatsapp: true
+          "name": "Steve B",
+          "role": "",
+          "phone": {
+            "text": "07741 900108",
+            "tel": "+447741900108",
+            "whatsapp": true
           },
-          email: "steveb@woodsfoodservice.co.uk"
+          "email": "steveb@woodsfoodservice.co.uk"
         },
         {
-          name: "Stefano",
-          role: "Account rep",
-          phone: null,
-          email: "stefano@woodsfoodservice.co.uk"
+          "name": "Stefano",
+          "role": "Account rep",
+          "phone": null,
+          "email": "stefano@woodsfoodservice.co.uk"
         }
       ],
-      general: {
-        phones: [],
-        emails: [
+      "general": {
+        "phones": [],
+        "emails": [
           "customerservice@woodsfoodservice.co.uk"
         ]
       },
-      notes: [
+      "notes": [
         "Discrepancies and credits go to customer service; Stefano is the account rep.",
         "Account rep on annual leave 16 Dec to 4 Jan: email customer service or Steve B and cc the rep. Call Steve B on 07741 900108.",
         "Christmas: closed Fri 25 to Mon 28 Dec and Fri 1 Jan; deliveries as normal on all other days. Fresh and prepped produce may be limited around market closures, so order ahead where possible."
       ]
     },
     {
-      names: [
+      "names": [
         "Select Meat"
       ],
-      who: "Jack Griffin and James (account managers)",
-      hideWho: true,
-      people: [
+      "who": "Jack Griffin and James (account managers)",
+      "hideWho": true,
+      "people": [
         {
-          name: "Jack Griffin",
-          role: "Account manager (main contact)",
-          phone: {
-            text: "07534 279121",
-            tel: "+447534279121",
-            whatsapp: true
+          "name": "Jack Griffin",
+          "role": "Account manager (main contact)",
+          "phone": {
+            "text": "07534 279121",
+            "tel": "+447534279121",
+            "whatsapp": true
           },
-          email: "jack@selectmeat.co.uk"
+          "email": "jack@selectmeat.co.uk"
         },
         {
-          name: "James",
-          role: "Account manager",
-          phone: {
-            text: "07759 512550",
-            tel: "+447759512550",
-            whatsapp: true
+          "name": "James",
+          "role": "Account manager",
+          "phone": {
+            "text": "07759 512550",
+            "tel": "+447759512550",
+            "whatsapp": true
           },
-          email: "james@selectmeat.co.uk"
+          "email": "james@selectmeat.co.uk"
         },
         {
-          name: "Kirk Newbegin",
-          role: "",
-          phone: {
-            text: "07955 205017",
-            tel: "+447955205017",
-            whatsapp: true
+          "name": "Kirk Newbegin",
+          "role": "",
+          "phone": {
+            "text": "07955 205017",
+            "tel": "+447955205017",
+            "whatsapp": true
           },
-          email: "kirk@selectmeat.co.uk"
+          "email": "kirk@selectmeat.co.uk"
         }
       ],
-      general: {
-        phones: [
+      "general": {
+        "phones": [
           {
-            label: "Office",
-            text: "020 7538 1288",
-            tel: "+442075381288",
-            whatsapp: false
+            "label": "Office",
+            "text": "020 7538 1288",
+            "tel": "+442075381288",
+            "whatsapp": false
           }
         ],
-        emails: [
+        "emails": [
           "orders@selectmeat.co.uk",
           "credits@selectmeat.co.uk",
           "info@selectmeat.co.uk"
         ]
       },
-      notes: [
+      "notes": [
         "Orders to orders@; Jack is the main contact; info@ for general enquiries.",
         "Credits: email credits@selectmeat.co.uk.",
         "Christmas: closed Fri 25 to Mon 28 Dec (bank holiday), Fri 1 Jan and Sun 3 Jan; open as usual Thu 24, Tue 29, Wed 30 and Thu 31 Dec and Sat 2 Jan. Usual order cut-offs apply."
       ]
     },
     {
-      names: [
+      "names": [
         "Belazu"
       ],
-      who: "Ollie Langston and Chris Winder",
-      hideWho: true,
-      people: [
+      "who": "Ollie Langston and Chris Winder",
+      "hideWho": true,
+      "people": [
         {
-          name: "Ollie Langston",
-          role: "",
-          phone: {
-            text: "07892 792656",
-            tel: "+447892792656",
-            whatsapp: true
+          "name": "Ollie Langston",
+          "role": "",
+          "phone": {
+            "text": "07892 792656",
+            "tel": "+447892792656",
+            "whatsapp": true
           },
-          email: "ollie@belazu.com"
+          "email": "ollie@belazu.com"
         },
         {
-          name: "Chris Winder",
-          role: "",
-          phone: {
-            text: "07960 861417",
-            tel: "+447960861417",
-            whatsapp: true
+          "name": "Chris Winder",
+          "role": "",
+          "phone": {
+            "text": "07960 861417",
+            "tel": "+447960861417",
+            "whatsapp": true
           },
-          email: null
+          "email": null
         }
       ],
-      general: {
-        phones: [],
-        emails: [
+      "general": {
+        "phones": [],
+        "emails": [
           "sales@belazu.com"
         ]
       },
-      notes: [
+      "notes": [
         "Ollie is on WhatsApp Business, 08:00 to 17:00.",
         "Delivered by courier, 5 working days' lead time. Christmas: closed weekends, Fri 25 Dec, Mon 28 Dec and Fri 1 Jan; no deliveries Tue 29 Dec.",
         "Order by 12pm Thu 17 Dec for delivery before Christmas, 12pm Mon 21 Dec for Wed 30 or Thu 31 Dec, and 12pm Wed 23 Dec for 4 Jan onwards. Between Christmas and New Year, contact them before 1pm."
       ]
     },
     {
-      names: [
+      "names": [
         "Harvey & Brockless"
       ],
-      who: "Joe Holden",
-      hideWho: true,
-      people: [
+      "who": "Joe Holden",
+      "hideWho": true,
+      "people": [
         {
-          name: "Joe Holden",
-          role: "",
-          phone: {
-            text: "07795 011881",
-            tel: "+447795011881",
-            whatsapp: true
+          "name": "Joe Holden",
+          "role": "",
+          "phone": {
+            "text": "07795 011881",
+            "tel": "+447795011881",
+            "whatsapp": true
           },
-          email: "joe.holden@harveyandbrockless.co.uk"
+          "email": "joe.holden@harveyandbrockless.co.uk"
         }
       ],
-      general: {
-        phones: [],
-        emails: [
+      "general": {
+        "phones": [],
+        "emails": [
           "central@harveyandbrockless.co.uk"
         ]
       },
-      notes: [
+      "notes": [
         "Christmas 2026 (own transport): deliveries as normal except no deliveries Sun 20 Dec, Fri 25 to Mon 28 Dec, Fri 1 Jan and Sun 3 Jan. Back as normal Sat 2 Jan and from Mon 4 Jan."
       ]
     },
     {
-      names: [
+      "names": [
         "Kelmscott · meat"
       ],
-      who: "Oliver",
-      hideWho: true,
-      people: [
+      "who": "Oliver",
+      "hideWho": true,
+      "people": [
         {
-          name: "Oliver",
-          role: "",
-          phone: {
-            text: "07979 155039",
-            tel: "+447979155039",
-            whatsapp: true
+          "name": "Oliver",
+          "role": "",
+          "phone": {
+            "text": "07979 155039",
+            "tel": "+447979155039",
+            "whatsapp": true
           },
-          email: null
+          "email": null
         }
       ],
-      general: {
-        phones: [],
-        emails: []
+      "general": {
+        "phones": [],
+        "emails": []
       },
-      notes: [
+      "notes": [
         "Usually delivers Monday and Thursday. Christmas: no delivery Thu 24 Dec."
       ]
     }
-  ],
+  ]
 };
